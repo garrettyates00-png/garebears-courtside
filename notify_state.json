@@ -6,7 +6,7 @@
   "3917376": "DAY_TO_DAY",
   "4066328": "",
   "3064514": "",
-  "4279888": "OUT",
+  "4279888": "",
   "2595516": "OUT",
   "4684742": "",
   "5041955": "",
@@ -16,7 +16,7 @@
   "4017837": "",
   "3147657": "",
   "3908845": "",
-  "3062679": "DAY_TO_DAY"
+  "3062679": "OUT"
  },
  "upgrade": {
   "3908845": 31.8,
@@ -166,6 +166,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-11-29T17:14-06:00",
+   "title": "Ja Morant: back to full health",
+   "body": "Ja Morant is back to full health.\nMorant will start Sunday's game against the Pelicans.",
+   "prio": 3
+  },
+  {
+   "at": "2026-11-29T17:14-06:00",
+   "title": "\ud83d\udea8 Josh Hart: OUT",
+   "body": "Josh Hart is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Nikola Vucevic (ORL, 30 avg) does.\nHart (calf) is questionable for Sunday's game against the Hawks.",
+   "prio": 5
+  },
   {
    "at": "2026-11-29T06:29-06:00",
    "title": "Jaylen Brown: day-to-day",
@@ -513,21 +525,9 @@
    "title": "\ud83c\udd93 Just dropped: Derik Queen",
    "body": "Derik Queen (NO, 30.5 avg) is now available. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 3
-  },
-  {
-   "at": "2026-11-15T09:36-06:00",
-   "title": "\ud83c\udd93 Just dropped: DeMar DeRozan",
-   "body": "DeMar DeRozan (DEN, 29.8 avg) is now available, on waivers until Tue 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-15T09:36-06:00",
-   "title": "\ud83c\udd93 Just dropped: Malik Monk",
-   "body": "Malik Monk (SAC, 27.7 avg) is now available, on waivers until Tue 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
   }
  ],
- "at": "2026-11-29T14:50-06:00",
+ "at": "2026-11-29T17:14-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
