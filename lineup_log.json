@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-29",
+  "status": "saved",
+  "moved": [
+   "Jarrett Allen: BE to UTIL, plays today (35.0 proj)",
+   "Alex Sarr: UTIL to BE, slot needed for a player with a game",
+   "Andrew Wiggins: BE to UTIL, plays today (24.9 proj)",
+   "Ivica Zubac: UTIL to BE, slot needed for a player with a game"
+  ],
+  "at": "Nov 29, 6:29 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-11-28",
   "status": "ok",
   "moved": [],
@@ -329,14 +342,5 @@
   "at": "Nov 19, 1:51 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-18",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 18, 10:43 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
