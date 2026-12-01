@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-01",
+  "status": "saved",
+  "moved": [
+   "Ja Morant: BE to PG, plays today (36.9 proj)",
+   "Alex Sarr: UTIL to BE, slot needed for a player with a game",
+   "Payton Pritchard: PG to BE, slot needed for a player with a game",
+   "Andrew Wiggins: BE to F, plays today (24.8 proj)",
+   "Ivica Zubac: BE to UTIL, plays today (32.3 proj)",
+   "John Collins: F to BE, slot needed for a player with a game"
+  ],
+  "at": "Dec 1, 2:44 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-01",
   "status": "error",
   "moved": [
    "Ja Morant: BE to PG, plays today (36.9 proj)",
@@ -330,14 +345,5 @@
   "at": "Nov 20, 11:13 AM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-11-20",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 20, 9:40 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
