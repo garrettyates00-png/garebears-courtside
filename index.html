@@ -1333,6 +1333,17 @@ html.usercol .mood.mwin .mword{filter:drop-shadow(0 0 22px color-mix(in srgb,var
 .whol em{font:600 13px var(--mono);font-style:normal;color:var(--mute)}
 /* other teams: owner-only tools hide (they act on Garebears' ESPN account) */
 html.guest #secMoves,html.guest #secAsk,html.guest #secAlerts,html.guest .luact,html.guest #luGo,html.guest #setRow,html.guest #force,html.guest .snav a[data-id="secMoves"],html.guest .snav a[data-id="secAsk"],html.guest .dpanel a[href="#secMoves"],html.guest .dpanel a[href="#secAsk"],html.guest .guestoff{display:none!important}
+
+/* team switcher row (menu on phones, top of the sidebar on desktop) */
+.whoRow{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:11px;width:100%;padding:10px 12px;margin:0 0 12px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.whoRow:hover,.whoRow:focus-visible{background:rgba(255,255,255,.07)}
+.whoRow img,.whoRow .ini{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none}
+.whoRow .ini{display:grid;place-items:center;font:700 12px var(--sans);font-style:normal;background:color-mix(in srgb,var(--a) 30%,rgba(255,255,255,.08))}
+.whoRow span{display:grid;min-width:0;flex:1}
+.whoRow small{font:600 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.whoRow b{font:600 14.5px var(--sans);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#whoSide{margin:0 0 12px;padding:8px 10px;gap:9px}#whoSide img,#whoSide .ini{width:28px;height:28px}#whoSide b{font-size:13.5px}#whoSide em{display:none}@media (max-width:700px){#whoSide{display:none}}
+.whoRow em{font:600 12px var(--sans);font-style:normal;color:var(--a);flex:none}
 </style></head><body><div id="boot" aria-label="Loading"><i class="baur"></i><i class="bgrain"></i><div class="bcore"><b class="blogo" data-t="GRINDEX"><span style="--i:0">G</span><span style="--i:1">R</span><span style="--i:2">I</span><span style="--i:3">N</span><span style="--i:4">D</span><span style="--i:5">E</span><span style="--i:6">X</span></b><small class="btag">Fantasy · Arena</small><i class="bline"></i></div></div>
 <div class="amb" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="grain" aria-hidden="true"></div><div class="frame" aria-hidden="true"></div><div class="btmfade" aria-hidden="true"></div>
 
@@ -1342,7 +1353,6 @@ html.guest #secMoves,html.guest #secAsk,html.guest #secAlerts,html.guest .luact,
     <div class="mark"><h1>Grindex</h1><span class="meta"><span class="dot" id="dot"></span><span id="pulled">Loading</span></span></div>
     <div class="seg" role="tablist" aria-label="Section"><button type="button" role="tab" data-view="fantasy" aria-selected="true">Fantasy</button><button type="button" role="tab" data-view="arena" aria-selected="false">Arena</button></div>
     <div class="btns">
-      <button class="b who" id="who" type="button" aria-label="Switch team"></button>
       <button class="b burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
       <button class="b" id="refresh" hidden type="button" title="Reload the newest published data" aria-label="Reload">Reload</button>
       <button class="b gear" id="gear" hidden type="button" aria-label="Colors" aria-expanded="false" title="Colors"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="13.5" cy="6.5" r="1.5"/><circle cx="17.5" cy="10.5" r="1.5"/><circle cx="8.5" cy="7.5" r="1.5"/><circle cx="6.5" cy="12.5" r="1.5"/><path d="M12 2a10 10 0 1 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A5.7 5.7 0 0 0 22 11.6C22 6.3 17.5 2 12 2z"/></svg></button>
@@ -1741,8 +1751,15 @@ $("#nr").addEventListener("click",e=>{const b=e.target.closest("[data-vid]");if(
 const STAT={0:"Points",3:"Assist",6:"Rebound",4:"Offensive rebound (bonus)",2:"Steal",1:"Block",17:"Three made",13:"Field goal made",14:"Field goal attempt",15:"Free throw made",16:"Free throw attempt",11:"Turnover",10:"Technical foul",37:"Double-double",38:"Triple-double",39:"Quadruple-double"};
 function renderScoring(){const sc=D.scoring||{};const order=[0,3,6,4,2,1,17,13,14,15,16,11,10,37,38,39];
   $("#scoring").innerHTML=order.filter(k=>sc[k]!=null).map(k=>`<div><span class="mute">${STAT[k]}</span><span class="v ${sc[k]<0?"down":""}">${sc[k]>0?"+":""}${sc[k]}</span></div>`).join("")}
+let autoAsk=0;
+async function autoRefresh(age){
+  if(age<40||forcing||document.hidden||!getTok()||(D.owner!=null&&D.me!==D.owner))return;
+  let last=0;try{last=+localStorage.getItem("grindex-autoref")||0}catch(e){}
+  if(Date.now()-Math.max(last,autoAsk)<25*60000)return;autoAsk=Date.now();try{localStorage.setItem("grindex-autoref",String(autoAsk))}catch(e){}
+  try{const r=await gh("/actions/workflows/refresh.yml/dispatches",{method:"POST",body:JSON.stringify({ref:"main"})});if(r.ok)$("#status").textContent="Pulling fresh data from ESPN…"}catch(e){}
+}
 function renderAll(){
-  const age=D.pulled_iso?(Date.now()-Date.parse(D.pulled_iso))/60000:0;
+  const age=D.pulled_iso?(Date.now()-Date.parse(D.pulled_iso))/60000:0;autoRefresh(age);
   if(document.body.dataset.view!=="arena")$("#pulled").textContent="Updated "+D.pulled;$("#dot").classList.toggle("stale",age>75);
   if(!forcing){if(age>75)staleNote(age);else $("#status").textContent=""}
   // each part renders on its own, so one failing section can't blank out the ones after it
@@ -1822,9 +1839,9 @@ function applyWho(){if(!D)return;if(D.owner==null){D.owner=D.me;D.ownerOpp=D.opp
   document.documentElement.classList.toggle("guest",D.me!==D.owner);whoChip()}
 const whoIni=n=>esc(String(n||"?").split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase());
 const whoImg=(t,c)=>t.logo?`<img src="${esc(t.logo)}" alt="" loading="lazy" onerror="this.outerHTML='<i class=&quot;ini${c||""}&quot;>${whoIni(t.name)}</i>'">`:`<i class="ini${c||""}">${whoIni(t.name)}</i>`;
-function whoChip(){const b=$("#who");if(!b||!D)return;const t=D.teams[D.me];
-  b.innerHTML=`${whoImg(t)}<span>${esc(t.name)}</span><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>`;
-  b.title="Viewing as "+t.name+". Tap to switch teams."}
+function whoChip(){document.querySelectorAll(".whoRow").forEach(b=>{if(!D)return;const t=D.teams[D.me];
+  b.innerHTML=`${whoImg(t)}<span><small>Viewing as</small><b>${esc(t.name)}</b></span><em>Switch</em>`;
+  b.title="Viewing as "+t.name+". Tap to switch teams."})}
 function whoPicker(first){if(!D)return;const m=document.createElement("div");m.className="modal whom";
   const cur=D.me,rows=Object.entries(D.teams).sort((a,b)=>(b[1].w-a[1].w)||(a[1].name.localeCompare(b[1].name)));
   m.innerHTML=`<div class="box" role="dialog" aria-label="Pick your team"><h2 style="margin:0">${first?"Which team is yours?":"Switch team"}</h2>
@@ -1833,11 +1850,11 @@ function whoPicker(first){if(!D)return;const m=document.createElement("div");m.c
     ${first?"":`<div class="btns" style="justify-content:flex-end"><button class="b" type="button" data-whox>Close</button></div>`}</div>`;
   document.body.appendChild(m);
   m.addEventListener("click",e=>{const b=e.target.closest("[data-who]");
-    if(b){try{localStorage.setItem(WHO_KEY,b.dataset.who)}catch(x){}m.remove();applyWho();renderAll();window.scrollTo({top:0});return}
+    if(b){const same=+b.dataset.who===D.me&&whoGet();try{localStorage.setItem(WHO_KEY,b.dataset.who)}catch(x){}m.remove();if(!same){document.documentElement.classList.add("booting");location.reload()}return}
     if(e.target.closest("[data-whox]")||(!first&&e.target===m))m.remove()})}
-document.addEventListener("click",e=>{if(e.target.closest("#who"))whoPicker(false)});
+document.addEventListener("click",e=>{if(e.target.closest(".whoRow")){e.stopPropagation();if(typeof drawer==="function")try{drawer(false)}catch(x){}whoPicker(false)}},true);
 async function load(force){try{const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();if(force||j.pulled!==lastPull){D=j;lastPull=j.pulled;applyWho();renderAll();return true}return false}catch(e){$("#pulled").textContent="Couldn't load data yet";return false}}
-const BUILD="1795885739";
+const BUILD="1796097052";
 async function checkBuild(){try{const t=await (await fetch("index.html?t="+Date.now(),{cache:"no-store"})).text();const m=t.match(/const BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&!m[1].startsWith("__"))location.reload()}catch(e){}}
 setInterval(()=>{if(!document.hidden)checkBuild()},90000);
 loadLog().then(()=>load(true)).then(()=>{if(D&&!whoGet()&&!getTok())whoPicker(true)});setInterval(()=>{if(!document.hidden)loadLog().then(()=>load(false))},120000);
@@ -1889,27 +1906,27 @@ async function runLineup(){const before=LOG[0]?LOG[0].at:"";$("#setRow").innerHT
   else if(ok===false)toast("Still publishing. Check back in a few minutes.");
   renderLineupAct()}
 </script>
-<script src="arena.js?v=1795885739"></script>
-<script src="season.js?v=1795885739"></script>
-<script src="standings.js?v=1795885739"></script>
-<script src="bets.js?v=1795885739"></script>
-<script src="trades.js?v=1795885739"></script>
-<script src="tradelab.js?v=1795885739"></script>
-<script src="betshub.js?v=1795885739"></script>
-<script src="sim.js?v=1795885739"></script>
-<script src="overunder.js?v=1795885739"></script>
-<script src="profile.js?v=1795885739"></script>
-<script src="ask.js?v=1795885739"></script>
-<script src="timeline.js?v=1795885739"></script>
-<script src="nav.js?v=1795885739"></script>
-<script src="hoops.js?v=1795885739"></script>
-<script src="insights.js?v=1795885739"></script>
-<script src="rostermoves.js?v=1795885739"></script>
-<script src="lineupedit.js?v=1795885739"></script>
-<script src="alerts.js?v=1795885739"></script>
-<script src="myseason.js?v=1795885739"></script>
-<script src="results.js?v=1795885739"></script>
-<script src="mood.js?v=1795885739"></script>
-<script src="live.js?v=1795885739"></script>
-<script src="fx.js?v=1795885739"></script>
+<script src="arena.js?v=1796097052"></script>
+<script src="season.js?v=1796097052"></script>
+<script src="standings.js?v=1796097052"></script>
+<script src="bets.js?v=1796097052"></script>
+<script src="trades.js?v=1796097052"></script>
+<script src="tradelab.js?v=1796097052"></script>
+<script src="betshub.js?v=1796097052"></script>
+<script src="sim.js?v=1796097052"></script>
+<script src="overunder.js?v=1796097052"></script>
+<script src="profile.js?v=1796097052"></script>
+<script src="ask.js?v=1796097052"></script>
+<script src="timeline.js?v=1796097052"></script>
+<script src="nav.js?v=1796097052"></script>
+<script src="hoops.js?v=1796097052"></script>
+<script src="insights.js?v=1796097052"></script>
+<script src="rostermoves.js?v=1796097052"></script>
+<script src="lineupedit.js?v=1796097052"></script>
+<script src="alerts.js?v=1796097052"></script>
+<script src="myseason.js?v=1796097052"></script>
+<script src="results.js?v=1796097052"></script>
+<script src="mood.js?v=1796097052"></script>
+<script src="live.js?v=1796097052"></script>
+<script src="fx.js?v=1796097052"></script>
 </body></html>

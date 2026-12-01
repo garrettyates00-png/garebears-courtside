@@ -24,8 +24,10 @@ function navBuild(){
   nav.innerHTML='<i class="ink" aria-hidden="true"></i>'+NAV[g].items.map(([id,l],i)=>`<a href="#${id}" data-id="${id}" data-g="${g}" style="--i:${i}">${l}</a>`).join("");
   nav.classList.remove("in");void nav.offsetWidth;nav.classList.add("in");
   const P=$("#drawer .dpanel");
-  P.innerHTML=Object.entries(NAV).map(([k,G])=>`<div class="dgrp ${k===g?"cur":""}"><div class="eyebrow">${G.label}</div>${G.items.map(([id,l])=>`<a href="#${id}" data-id="${id}" data-g="${k}">${l}</a>`).join("")}</div>`).join("")+`<div class="dacts"><button type="button" data-act="refresh">Reload published data</button><button type="button" data-act="gear">Colors</button></div>`;
+  P.innerHTML='<button type="button" class="whoRow"></button>'+Object.entries(NAV).map(([k,G])=>`<div class="dgrp ${k===g?"cur":""}"><div class="eyebrow">${G.label}</div>${G.items.map(([id,l])=>`<a href="#${id}" data-id="${id}" data-g="${k}">${l}</a>`).join("")}</div>`).join("")+`<div class="dacts"><button type="button" data-act="refresh">Reload published data</button><button type="button" data-act="gear">Colors</button></div>`;
   P.querySelectorAll("a").forEach((a,i)=>a.style.setProperty("--i",i));
+  nav.insertAdjacentHTML("afterbegin",'<button type="button" id="whoSide" class="whoRow"></button>');
+  if(typeof whoChip==="function")whoChip();
   navActive=null;spy();
 }
 function ink(a){const nav=$("#snav"),k=nav.querySelector(".ink");if(!a){k.style.opacity=0;return}

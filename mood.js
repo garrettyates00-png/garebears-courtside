@@ -97,7 +97,7 @@ function renderMood(){
     const bits=[];
     if(myAdd||opAdd)bits.push(`you scored <b>${moodNum(myAdd)}</b>${gm.length?` (${gm.slice(0,2).map(([id,v])=>`${nm(id)} +${Math.round(v)}`).join(", ")})`:""}, they scored <b>${moodNum(opAdd)}</b>${go.length?` (${go.slice(0,2).map(([id,v])=>`${nm(id)} +${Math.round(v)}`).join(", ")})`:""}`);
     if(Math.abs(projM)>=8||Math.abs(projO)>=8)bits.push(`your projection ${projM>=0?"rose":"fell"} ${Math.abs(projM)}`+(Math.abs(projO)>=8?`, theirs ${projO>=0?"rose":"fell"} ${Math.abs(projO)}`:""));
-    chg=`<div class="mchg ${dw>=0?"up":"down"}"><span class="mchgv">${dw>=0?"▲":"▼"} ${Math.abs(dw).toFixed(0)}% win chance</span><span>since ${ws}${bits.length?": "+bits.join("; "):""}.</span></div>`;
+    chg=`<div class="mchg ${dw>=0?"up":"down"}"><span class="mchgv">Win chance ${dw>=0?"▲":"▼"}${Math.abs(dw).toFixed(0)}</span><span>since ${ws}${bits.length?": "+bits.join("; "):""}.</span></div>`;
   }
   // win-chance trail for the week (this device's snapshots)
   const tr=H.s.map(x=>x.wp);let spark="";
@@ -114,7 +114,7 @@ function renderMood(){
   const n0=v=>String(Math.round(v)),vs=(a,b)=>`${n0(a)}<small>vs ${n0(b)}</small>`;
   const chips=[live?chip("Score",vs(sm,so),lead>=0?"up":"down"):chip("Projected",vs(fm,fo)),
     dToday!=null?chip("Today",`${dToday>=0?"+":"−"}${n0(Math.abs(dToday))}<small>vs pace</small>`,dToday>=0?"up":"down"):"",
-    LV.ok?chip("Left",`${left}<small>vs ${oleft}</small>`):"",
+    LV.ok?chip("Left today",`${left}<small>vs ${oleft}</small>`):"",
     live?chip("Final",vs(fm,fo),fm>=fo?"up":"down"):""].join("");
   if(!salty)return moodDesk(el,{cls,word,quip,oname,live,sm,so,fm,fo,wp,ex,chg,tr,spark,why,left,oleft});
   el.className="mood "+cls+(salty?"":" band");

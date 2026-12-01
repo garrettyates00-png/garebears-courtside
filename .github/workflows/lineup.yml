@@ -18,6 +18,9 @@ on:
     - cron: "41 19 * * *"
     - cron: "41 20 * * *"
     - cron: "41 21 * * *"
+    - cron: "41 23 * * *"   # evening runs only refresh data (backup for refresh.yml, which GitHub often skips)
+    - cron: "41 1 * * *"
+    - cron: "41 3 * * *"
   workflow_dispatch:       # also the Set lineup button on the dashboard
     inputs:
       dry_run:
@@ -56,11 +59,9 @@ jobs:
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"; echo "pass=$pass" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.go == '1'
         with:
           python-version: "3.12"
       - run: pip install requests numpy scipy
-        if: steps.gate.outputs.go == '1'
       - name: Set lineup on ESPN
         if: steps.gate.outputs.go == '1'
         env:
@@ -72,14 +73,14 @@ jobs:
           CUSTOM_LINEUP: ${{ inputs.lineup }}
           LINEUP_DAY: ${{ inputs.day }}
         run: python setlineup.py
-      - name: Refresh dashboard data
-        if: always() && steps.gate.outputs.go == '1'
+      - name: Refresh dashboard data (every run, even when the lineup step is skipped)
+        if: always()
         env:
           ESPN_S2: ${{ secrets.ESPN_S2 }}
           ESPN_SWID: ${{ secrets.ESPN_SWID }}
         run: python fetch.py
       - name: Commit
-        if: always() && steps.gate.outputs.go == '1'
+        if: always()
         run: |
           git config user.name "courtside-bot"
           git config user.email "courtside-bot@users.noreply.github.com"
