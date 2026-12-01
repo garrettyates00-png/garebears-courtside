@@ -11,6 +11,22 @@
    "John Collins: F to BE, slot needed for a player with a game"
   ],
   "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 1, 1:54 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-01",
+  "status": "error",
+  "moved": [
+   "Ja Morant: BE to PG, plays today (36.9 proj)",
+   "Alex Sarr: UTIL to BE, slot needed for a player with a game",
+   "Payton Pritchard: PG to BE, slot needed for a player with a game",
+   "Andrew Wiggins: BE to F, plays today (24.8 proj)",
+   "Ivica Zubac: BE to UTIL, plays today (32.3 proj)",
+   "John Collins: F to BE, slot needed for a player with a game"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
   "at": "Dec 1, 1:11 AM CT",
   "src": "schedule",
   "pass": "early"
@@ -323,19 +339,5 @@
   "at": "Nov 20, 9:40 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-20",
-  "status": "saved",
-  "moved": [
-   "Bam Adebayo: PF to BE",
-   "Darryn Peterson: BE to PG",
-   "Payton Pritchard: PG to BE",
-   "John Collins: BE to PF"
-  ],
-  "custom": true,
-  "at": "Nov 20, 8:25 AM CT",
-  "src": "button",
-  "pass": ""
  }
 ]
