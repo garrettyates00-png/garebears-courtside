@@ -3,6 +3,17 @@
   "date": "2026-12-01",
   "status": "saved",
   "moved": [
+   "Payton Pritchard: BE to SG, no game today, fills an open starting slot",
+   "Josh Hart: SG to BE, out"
+  ],
+  "at": "Dec 1, 12:44 PM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-01",
+  "status": "saved",
+  "moved": [
    "Ja Morant: BE to PG, plays today (36.9 proj)",
    "Alex Sarr: UTIL to BE, slot needed for a player with a game",
    "Payton Pritchard: PG to BE, slot needed for a player with a game",
@@ -336,14 +347,5 @@
   "at": "Nov 21, 1:24 AM CT",
   "src": "button",
   "pass": ""
- },
- {
-  "date": "2026-11-20",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 20, 11:13 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]

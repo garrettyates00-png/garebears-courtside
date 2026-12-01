@@ -16,7 +16,7 @@
   "4017837": "",
   "3147657": "",
   "3908845": "",
-  "3062679": "DAY_TO_DAY"
+  "3062679": "OUT"
  },
  "upgrade": {
   "3908845": 31.8,
@@ -38,7 +38,6 @@
   3135045,
   4066262,
   4277811,
-  4278067,
   4278129,
   4351852,
   4395723,
@@ -51,6 +50,7 @@
   4592691,
   4593125,
   4594327,
+  4600663,
   4601023,
   4683634,
   4683678,
@@ -61,8 +61,8 @@
   4873153,
   4896372,
   5061589,
-  5093267,
   5101761,
+  5105550,
   5107173,
   5254165
  ],
@@ -163,10 +163,19 @@
   "r|2026-11-28|8|ADD:Jusuf Nurkic|DROP:Yves Missi",
   "r|2026-11-30|1|ADD:De'Andre Hunter|DROP:Derrick Jones Jr.",
   "r|2026-11-30|1|ADD:Isaiah Joe|DROP:De'Andre Hunter",
-  "r|2026-11-30|1|ADD:Tre Jones|DROP:Grayson Allen"
+  "r|2026-11-30|1|ADD:Tre Jones|DROP:Grayson Allen",
+  "r|2026-11-30|4|ADD:Collin Murray-Boyles|DROP:Kenrich Williams",
+  "r|2026-12-01|7|ADD:Jordan Goodwin|DROP:Brayden Burries",
+  "r|2026-12-01|9|ADD:Nic Claxton|DROP:Zach Edey"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-01T12:44-06:00",
+   "title": "Josh Hart: OUT",
+   "body": "Josh Hart is OUT.\nHart (calf) is questionable for Tuesday's game against the Bulls.",
+   "prio": 3
+  },
   {
    "at": "2026-11-30T21:52-06:00",
    "title": "Jaylen Brown: OUT",
@@ -520,15 +529,9 @@
    "title": "Alex Sarr: back to full health",
    "body": "Alex Sarr is back to full health.\nSarr (illness) is available to play in Sunday's game against Houston.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-15T09:36-06:00",
-   "title": "Donovan Mitchell: day-to-day",
-   "body": "Donovan Mitchell is day-to-day.\nMitchell (knee) has been ruled out for Saturday's game against the Mavericks.",
-   "prio": 3
   }
  ],
- "at": "2026-11-30T22:10-06:00",
+ "at": "2026-12-01T12:44-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
