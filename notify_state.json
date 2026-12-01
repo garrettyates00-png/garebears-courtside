@@ -3,7 +3,7 @@
   "4594268": "OUT",
   "3908809": "",
   "4066261": "",
-  "3917376": "DAY_TO_DAY",
+  "3917376": "OUT",
   "4066328": "",
   "3064514": "",
   "4279888": "",
@@ -35,12 +35,12 @@
   2991350,
   3032979,
   3064482,
+  3135045,
   4066262,
   4277811,
   4278067,
   4278129,
   4351852,
-  4395626,
   4395723,
   4431679,
   4431736,
@@ -160,10 +160,19 @@
   "r|2026-11-28|4|ADD:Kenrich Williams|DROP:Charles Bassey",
   "r|2026-11-28|7|ADD:Brayden Burries|DROP:Dominick Barlow",
   "r|2026-11-28|7|ADD:Dominick Barlow|DROP:De'Andre Hunter",
-  "r|2026-11-28|8|ADD:Jusuf Nurkic|DROP:Yves Missi"
+  "r|2026-11-28|8|ADD:Jusuf Nurkic|DROP:Yves Missi",
+  "r|2026-11-30|1|ADD:De'Andre Hunter|DROP:Derrick Jones Jr.",
+  "r|2026-11-30|1|ADD:Isaiah Joe|DROP:De'Andre Hunter",
+  "r|2026-11-30|1|ADD:Tre Jones|DROP:Grayson Allen"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-11-30T21:52-06:00",
+   "title": "Jaylen Brown: OUT",
+   "body": "Jaylen Brown is OUT.\nBrown (hamstring) won't play Tuesday against Memphis.",
+   "prio": 3
+  },
   {
    "at": "2026-11-30T07:23-06:00",
    "title": "Josh Hart: day-to-day",
@@ -517,15 +526,9 @@
    "title": "Donovan Mitchell: day-to-day",
    "body": "Donovan Mitchell is day-to-day.\nMitchell (knee) has been ruled out for Saturday's game against the Mavericks.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-15T09:36-06:00",
-   "title": "Jarrett Allen: day-to-day",
-   "body": "Jarrett Allen is day-to-day.\nAllen (knee) has been ruled out for Saturday's game against the Mavericks.",
-   "prio": 3
   }
  ],
- "at": "2026-11-30T07:23-06:00",
+ "at": "2026-11-30T21:52-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
