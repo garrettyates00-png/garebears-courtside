@@ -1,38 +1,7 @@
-{
- "kind": "player",
- "id": "4065733",
- "name": "Ty Jerome",
- "at": "2026-11-13T22:00:52Z",
- "headline": "Ty Jerome is playing like Memphis's top scorer at 26.2 points a night, but the team has slid to 1-4 in its last five.",
- "good": [
-  "He is averaging 26.2 points, 4.8 assists and 3.5 rebounds in 30.8 minutes over 10 games, all as a starter.",
-  "He is very efficient for a high-volume guard: 62.5% true shooting on a 32.1% usage rate, with 36.6% from three and 89.7% at the line.",
-  "He has had two huge nights: 45 points on 17 of 25 against Utah on Oct 22 and 40 points on 14 of 22 against New Orleans on Nov 3.",
-  "The grade file gives him an A (90) for elite production in his minutes, and his impact score is 42.0 with a +8.4 plus-minus per game."
- ],
- "bad": [
-  "Scoring has cooled off a bit since the 40-point game: 23, 21, 27 and 22 points in the next four, and he shot 1 of 5 from three against Denver on Nov 12.",
-  "He has had quiet shooting nights, like 3 of 12 against Portland (10 points) and 4 of 15 against Utah on Oct 27 (15 points).",
-  "He turns it over 2.5 times a game, with 5 giveaways in the preseason opener and 4 each against Golden State, New Orleans and Indiana."
- ],
- "fans": "Coverage has focused on his scoring breakout, with Roundtable crediting more shot volume, better conditioning and a looser mindset for the jump to roughly 26 points a game. NBA.com and CBS Sports describe him as an unlikely scoring leader who is locked in as the starting point guard. I did not find reddit threads or much critical analysis in the search results, so the fan mood here is mostly positive but thinly sourced.",
- "outlook": "Memphis (7-4) visits New Orleans (4-8) tonight, Friday Nov 13, with the Grizzlies listed as 3.5 point favorites. The Pelicans were the team he scored 40 against earlier this month, so expect a big scoring role again as Memphis tries to snap a 1-4 stretch.",
- "sources": [
-  {
-   "title": "Ty Jerome explains what changed to fuel his Grizzlies scoring breakout (Roundtable)",
-   "url": "https://roundtable.io/sports/nba/grizzlies/news/ty-jerome-explains-what-changed-to-fuel-his-grizzlies-scoring-breakout"
-  },
-  {
-   "title": "Inside Ty Jerome's scoring breakout (NBA.com)",
-   "url": "https://www.nba.com/news/inside-ty-jerome-scoring-breakout-2026-27"
-  },
-  {
-   "title": "Nuggets beat Grizzlies 123-118 (ESPN)",
-   "url": "http://www.espn.com/nba/recap?gameId=401909970"
-  },
-  {
-   "title": "Pelicans host Grizzlies Friday for NBA Cup group stage matchup (ESPN)",
-   "url": "http://www.espn.com/nba/preview?gameId=401909300"
-  }
- ]
-}
+{"kind":"player","id":"4065733","name":"Ty Jerome","at":"2026-12-03T13:15:00Z",
+"headline":"Ty Jerome is Memphis' high-usage engine, but he is coming off two cold shooting nights in back-to-back losses.",
+"good":["He averages 18.0 points, 5.1 assists and 1.5 steals in 27.9 minutes over 8 games, all starts.","He shoots 94.4 percent from the line and posted a 29-point night against Charlotte with 7 threes on 12 tries, plus a plus-18 mark.","His usage rate is 32.7 percent, with an impact score of 32.6, and he carries a B grade (67) described as elite production for his minutes.","He had 9 assists against New Orleans and 4 steals against the Clippers (17 points, 7 assists, plus-23)."],
+"bad":["Efficiency is the problem: 40.1 percent from the field, 29.3 percent from three and a 49.7 true shooting mark.","He shot 4-of-15 against the Lakers (11 points) and 5-of-14 against Philadelphia (12 points), both Memphis losses, with a combined minus-22 across those two games.","He averages 3.0 turnovers per game, including 5 against Minnesota on Nov. 22 and 5 against Charlotte."],
+"fans":"Coverage has framed Jerome as a scoring breakout. He credited more shot volume, better conditioning and a freer mindset, and he has the highest usage on the team. Analysts also expect him to keep running the offense while rookie Cameron Boozer is out about four weeks with a sprained ankle. I did not find fan thread data, so sentiment beyond that is not confirmed.",
+"outlook":"Memphis (15-7, fifth in the West) visits Detroit tonight at Little Caesars Arena, where the Pistons are 7.5 point favorites. Expect Jerome to keep a heavy shot load, and the main question is whether his shooting rebounds from the last two games.",
+"sources":[{"title":"Inside Ty Jerome's scoring breakout (NBA.com)","url":"https://www.nba.com/news/inside-ty-jerome-scoring-breakout-2026-27"},{"title":"Ty Jerome explains what changed to fuel his Grizzlies scoring breakout (Roundtable)","url":"https://roundtable.io/sports/nba/grizzlies/news/ty-jerome-explains-what-changed-to-fuel-his-grizzlies-scoring-breakout"},{"title":"Ty Jerome game log (ESPN)","url":"https://www.espn.com/nba/player/gamelog/_/id/4065733/ty-jerome"},{"title":"Ty Jerome news (Fox Sports)","url":"https://www.foxsports.com/nba/ty-jerome-player"}]}
