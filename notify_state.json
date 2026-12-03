@@ -37,13 +37,13 @@
   3032979,
   3064482,
   3135045,
+  4066211,
   4066262,
   4277811,
   4278129,
   4351852,
   4395723,
   4431679,
-  4431736,
   4431785,
   4432241,
   4432582,
@@ -169,7 +169,8 @@
   "r|2026-12-01|7|ADD:Jordan Goodwin|DROP:Brayden Burries",
   "r|2026-12-01|9|ADD:Nic Claxton|DROP:Zach Edey",
   "r|2026-12-02|4|ADD:Scoot Henderson",
-  "r|2026-12-02|7|ADD:Dominick Barlow|DROP:Jordan Goodwin"
+  "r|2026-12-02|7|ADD:Dominick Barlow|DROP:Jordan Goodwin",
+  "r|2026-12-03|7|ADD:Toumani Camara|DROP:Daniss Jenkins"
  ],
  "seeded": true,
  "log": [
@@ -534,7 +535,7 @@
    "prio": 4
   }
  ],
- "at": "2026-12-02T21:49-06:00",
+ "at": "2026-12-03T13:16-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
