@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-03",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 3, 11:26 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-03",
   "status": "saved",
   "moved": [
    "Darryn Peterson: BE to G, plays today (30.8 proj)",
@@ -341,22 +350,6 @@
    "Andrew Wiggins: BE to UTIL, plays today (25.0 proj)"
   ],
   "at": "Nov 22, 8:46 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-11-22",
-  "status": "error",
-  "moved": [
-   "Donovan Mitchell: G to BE, slot needed for a player with a game",
-   "Bam Adebayo: BE to C, plays today (42.0 proj)",
-   "Jarrett Allen: C to BE, slot needed for a player with a game",
-   "Julius Randle: UTIL to BE, slot needed for a player with a game",
-   "Darryn Peterson: BE to G, plays today (31.5 proj)",
-   "Andrew Wiggins: BE to UTIL, plays today (25.0 proj)"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Nov 22, 1:23 AM CT",
   "src": "schedule",
   "pass": "early"
  }
