@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-03",
+  "status": "error",
+  "moved": [
+   "Darryn Peterson: BE to G, plays today (30.8 proj)",
+   "Alex Sarr: BE to F, plays today (31.7 proj)",
+   "Andrew Wiggins: BE to UTIL, plays today (24.5 proj)",
+   "Mikal Bridges: G to BE, slot needed for a player with a game",
+   "John Collins: F to BE, slot needed for a player with a game",
+   "Josh Hart: UTIL to BE, slot needed for a player with a game"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 3, 1:59 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-02",
   "status": "saved",
   "moved": [
@@ -337,16 +353,5 @@
   "at": "Nov 21, 11:46 AM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-11-21",
-  "status": "saved",
-  "moved": [
-   "Darryn Peterson: PG to BE, slot needed for a player with a game",
-   "Payton Pritchard: BE to PG, plays today (28.4 proj)"
-  ],
-  "at": "Nov 21, 6:31 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
