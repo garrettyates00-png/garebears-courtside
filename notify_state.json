@@ -16,7 +16,7 @@
   "4017837": "",
   "3147657": "",
   "3908845": "",
-  "3062679": "DAY_TO_DAY"
+  "3062679": ""
  },
  "upgrade": {
   "3908845": 31.8,
@@ -54,7 +54,6 @@
   4600663,
   4601023,
   4683634,
-  4683678,
   4683688,
   4683766,
   4684793,
@@ -62,6 +61,7 @@
   4873153,
   4896372,
   5061589,
+  5093267,
   5101761,
   5105550,
   5107173,
@@ -168,10 +168,17 @@
   "r|2026-11-30|4|ADD:Collin Murray-Boyles|DROP:Kenrich Williams",
   "r|2026-12-01|7|ADD:Jordan Goodwin|DROP:Brayden Burries",
   "r|2026-12-01|9|ADD:Nic Claxton|DROP:Zach Edey",
+  "r|2026-12-02|4|ADD:Scoot Henderson",
   "r|2026-12-02|7|ADD:Dominick Barlow|DROP:Jordan Goodwin"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-02T21:49-06:00",
+   "title": "Josh Hart: back to full health",
+   "body": "Josh Hart is back to full health.\nHart (calf) will play in Wednesday's game against Milwaukee, per Jared Schwartz of the New York Post.",
+   "prio": 3
+  },
   {
    "at": "2026-12-02T12:10-06:00",
    "title": "\ud83d\udea8 Josh Hart: day-to-day",
@@ -525,15 +532,9 @@
    "title": "\u2b06\ufe0f Upgrade: John Collins",
    "body": "John Collins (DET, 31.8 avg) is a on waivers, clears Tue 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 4
-  },
-  {
-   "at": "2026-11-15T15:40-06:00",
-   "title": "\u2705 Your move went through",
-   "body": "Added Keegan Murray \u00b7 Dropped John Collins",
-   "prio": 3
   }
  ],
- "at": "2026-12-02T12:10-06:00",
+ "at": "2026-12-02T21:49-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
