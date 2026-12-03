@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-03",
+  "status": "saved",
+  "moved": [
+   "Darryn Peterson: BE to G, plays today (30.8 proj)",
+   "Alex Sarr: BE to F, plays today (31.7 proj)",
+   "Andrew Wiggins: BE to UTIL, plays today (24.5 proj)",
+   "Mikal Bridges: G to BE, slot needed for a player with a game",
+   "John Collins: F to BE, slot needed for a player with a game",
+   "Josh Hart: UTIL to BE, slot needed for a player with a game"
+  ],
+  "at": "Dec 3, 3:26 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-03",
   "status": "error",
   "moved": [
    "Darryn Peterson: BE to G, plays today (30.8 proj)",
@@ -344,14 +359,5 @@
   "at": "Nov 22, 1:23 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-21",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 21, 11:46 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
