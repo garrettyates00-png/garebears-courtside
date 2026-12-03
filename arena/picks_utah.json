@@ -253,5 +253,17 @@
   "result": "L",
   "profit": -100,
   "final": "107-120"
+ },
+ {
+  "id": "401910089",
+  "date": "2026-12-04T03:00Z",
+  "opp": "POR",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": -10.5,
+  "edge": 4.7,
+  "price": -110,
+  "made": "2026-12-03T13:53:48.586599+00:00"
  }
 ]
