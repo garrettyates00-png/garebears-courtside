@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-04",
+  "status": "saved",
+  "moved": [
+   "Jaylen Brown: BE to UTIL",
+   "Ivica Zubac: UTIL to BE"
+  ],
+  "custom": true,
+  "at": "Dec 4, 5:26 PM CT",
+  "src": "button",
+  "pass": ""
+ },
+ {
+  "date": "2026-12-04",
   "status": "ok",
   "moved": [],
   "note": "Lineup was already optimal.",
@@ -328,20 +340,5 @@
   "at": "Nov 23, 12:34 PM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-11-23",
-  "status": "saved",
-  "moved": [
-   "Jaylen Brown: BE to UTIL, plays today (33.9 proj)",
-   "Jarrett Allen: BE to UTIL, plays today (35.8 proj)",
-   "Julius Randle: BE to PF, plays today (36.3 proj)",
-   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game",
-   "Mikal Bridges: UTIL to BE, slot needed for a player with a game",
-   "John Collins: PF to BE, slot needed for a player with a game"
-  ],
-  "at": "Nov 23, 5:13 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
