@@ -176,7 +176,8 @@
   "r|2026-12-03|10|ADD:Bones Hyland|DROP:Zaccharie Risacher",
   "r|2026-12-03|10|ADD:Jaxson Hayes|DROP:Naji Marshall",
   "r|2026-12-03|10|ADD:Pelle Larsson|DROP:Ryan Rollins",
-  "r|2026-12-03|7|ADD:Toumani Camara|DROP:Daniss Jenkins"
+  "r|2026-12-03|7|ADD:Toumani Camara|DROP:Daniss Jenkins",
+  "r|2026-12-04|10|ADD:Luguentz Dort|DROP:Pelle Larsson"
  ],
  "seeded": true,
  "log": [
@@ -541,7 +542,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-04T04:13-06:00",
+ "at": "2026-12-04T13:25-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
