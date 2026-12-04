@@ -22,9 +22,12 @@
   "3908845": 31.8,
   "3062679": 33.0,
   "4591725": 31.9,
-  "4600663": 33.2
+  "4600663": 33.2,
+  "4437244": 32.4
  },
- "stream": {},
+ "stream": {
+  "7|4600663|3059319": "2026-12-04"
+ },
  "fa_ids": [
   6478,
   6589,
@@ -47,6 +50,7 @@
   4432241,
   4432582,
   4432810,
+  4437244,
   4591725,
   4592691,
   4593125,
@@ -63,7 +67,6 @@
   5061589,
   5093267,
   5101761,
-  5105550,
   5107173,
   5254165
  ],
@@ -177,6 +180,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-04T04:13-06:00",
+   "title": "\u2b06\ufe0f Upgrade: Jalen Green",
+   "body": "Jalen Green (NO, 32.4 avg) is a on waivers, clears Sun 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-04T04:13-06:00",
+   "title": "\ud83d\udcc8 Pickup: +33 this week",
+   "body": "Add Zach Edey (MEM, 1 games from today), drop Andrew Wiggins. About +33 points this week.",
+   "prio": 4
+  },
   {
    "at": "2026-12-02T21:49-06:00",
    "title": "Josh Hart: back to full health",
@@ -524,21 +539,9 @@
    "title": "\ud83c\udd93 Just dropped: Nic Claxton",
    "body": "Nic Claxton (CHI, 30.3 avg) is now available, on waivers until Tue 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 3
-  },
-  {
-   "at": "2026-11-15T18:20-06:00",
-   "title": "\ud83e\udd1d Trade offer",
-   "body": "You get Joel Embiid, Fred VanVleet for Donovan Mitchell. Run it in the Trade lab before you answer.",
-   "prio": 5
-  },
-  {
-   "at": "2026-11-15T15:40-06:00",
-   "title": "\u2b06\ufe0f Upgrade: John Collins",
-   "body": "John Collins (DET, 31.8 avg) is a on waivers, clears Tue 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 4
   }
  ],
- "at": "2026-12-03T21:40-06:00",
+ "at": "2026-12-04T04:13-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
