@@ -4,6 +4,15 @@
   "status": "ok",
   "moved": [],
   "note": "Lineup was already optimal.",
+  "at": "Dec 4, 11:22 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-04",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
   "at": "Dec 4, 4:13 AM CT",
   "src": "schedule",
   "pass": "early"
@@ -334,17 +343,5 @@
   "at": "Nov 23, 5:13 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-22",
-  "status": "saved",
-  "moved": [
-   "Donovan Mitchell: BE to UTIL, no game today, fills an open starting slot",
-   "Norman Powell: SF to BE, out",
-   "Ausar Thompson: UTIL to SF, plays today (34.8 proj)"
-  ],
-  "at": "Nov 22, 10:36 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
