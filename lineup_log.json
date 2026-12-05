@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-05",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 5, 10:35 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-05",
   "status": "saved",
   "moved": [
    "Jaylen Brown: UTIL to BE, out",
@@ -330,17 +339,5 @@
   "at": "Nov 24, 11:21 AM CT",
   "src": "button",
   "pass": ""
- },
- {
-  "date": "2026-11-24",
-  "status": "error",
-  "moved": [
-   "Ivica Zubac: UTIL to BE, slot needed for a player with a game",
-   "John Collins: BE to UTIL, plays today (27.3 proj)"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Nov 24, 12:54 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
