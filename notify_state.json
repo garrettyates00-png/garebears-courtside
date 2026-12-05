@@ -39,6 +39,7 @@
   2991350,
   3032979,
   3064482,
+  3133628,
   3135045,
   4066262,
   4277811,
@@ -48,7 +49,6 @@
   4431679,
   4431785,
   4432241,
-  4432582,
   4432810,
   4437244,
   4591725,
@@ -177,7 +177,8 @@
   "r|2026-12-03|10|ADD:Jaxson Hayes|DROP:Naji Marshall",
   "r|2026-12-03|10|ADD:Pelle Larsson|DROP:Ryan Rollins",
   "r|2026-12-03|7|ADD:Toumani Camara|DROP:Daniss Jenkins",
-  "r|2026-12-04|10|ADD:Luguentz Dort|DROP:Pelle Larsson"
+  "r|2026-12-04|10|ADD:Luguentz Dort|DROP:Pelle Larsson",
+  "r|2026-12-05|7|ADD:Daniss Jenkins|DROP:Myles Turner"
  ],
  "seeded": true,
  "log": [
@@ -542,7 +543,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-05T04:33-06:00",
+ "at": "2026-12-05T12:56-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
