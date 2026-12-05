@@ -268,5 +268,17 @@
   "result": "W",
   "profit": 90.91,
   "final": "98-113"
+ },
+ {
+  "id": "401937097",
+  "date": "2026-12-06T22:00Z",
+  "opp": "UTAH",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": -3.5,
+  "edge": 1.0,
+  "price": -110,
+  "made": "2026-12-05T23:18:12.554432+00:00"
  }
 ]
