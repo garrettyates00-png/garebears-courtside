@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-05",
+  "status": "saved",
+  "moved": [
+   "Jaylen Brown: UTIL to BE, out",
+   "John Collins: BE to UTIL, plays today (27.4 proj)"
+  ],
+  "at": "Dec 5, 3:47 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-04",
   "status": "saved",
   "moved": [
@@ -331,14 +342,5 @@
   "at": "Nov 24, 12:54 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-23",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 23, 12:34 PM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
