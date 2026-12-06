@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-06",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 6, 10:35 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-06",
   "status": "saved",
   "moved": [
    "Andrew Wiggins: UTIL to BE, slot needed for a player with a game",
@@ -332,14 +341,5 @@
   "at": "Nov 25, 6:39 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-24",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 24, 12:02 PM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
