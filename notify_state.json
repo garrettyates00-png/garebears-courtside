@@ -4,7 +4,7 @@
   "3908809": "",
   "4066261": "",
   "3917376": "OUT",
-  "4066328": "",
+  "4066328": "DAY_TO_DAY",
   "3064514": "",
   "4279888": "",
   "2595516": "OUT",
@@ -26,7 +26,9 @@
   "4437244": 32.4
  },
  "stream": {
-  "7|4600663|3059319": "2026-12-04"
+  "7|4600663|3059319": "2026-12-04",
+  "7|4591725|4066354": "2026-12-05",
+  "7|6478|3908845": "2026-12-05"
  },
  "fa_ids": [
   6478,
@@ -178,10 +180,29 @@
   "r|2026-12-03|10|ADD:Pelle Larsson|DROP:Ryan Rollins",
   "r|2026-12-03|7|ADD:Toumani Camara|DROP:Daniss Jenkins",
   "r|2026-12-04|10|ADD:Luguentz Dort|DROP:Pelle Larsson",
-  "r|2026-12-05|7|ADD:Daniss Jenkins|DROP:Myles Turner"
+  "r|2026-12-05|7|ADD:Daniss Jenkins|DROP:Myles Turner",
+  "r|2026-12-05|8|ADD:Kris Murray|DROP:Kevin Porter Jr."
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-05T18:55-06:00",
+   "title": "Jarrett Allen: day-to-day",
+   "body": "Jarrett Allen is day-to-day.\nAllen (oblique) is listed as questionable for Sunday's game versus Orlando.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-05T18:55-06:00",
+   "title": "\ud83d\udcc8 Pickup: +32 this week",
+   "body": "Add Ryan Rollins (MIL, 1 games from Sun), drop Payton Pritchard. About +32 points this week.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-05T18:55-06:00",
+   "title": "\ud83d\udcc8 Pickup: +30 this week",
+   "body": "Add Nikola Vucevic (ORL, 1 games from Sun), drop John Collins. About +30 points this week, about 22 less after that.",
+   "prio": 4
+  },
   {
    "at": "2026-12-04T04:13-06:00",
    "title": "\u2b06\ufe0f Upgrade: Jalen Green",
@@ -523,27 +544,9 @@
    "title": "Donovan Mitchell: back to full health",
    "body": "Donovan Mitchell is back to full health.\nMitchell (knee) has been ruled out for Saturday's game against the Mavericks.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-15T18:20-06:00",
-   "title": "Jarrett Allen: back to full health",
-   "body": "Jarrett Allen is back to full health.\nAllen (knee) has been ruled out for Saturday's game against the Mavericks.",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-15T18:20-06:00",
-   "title": "\ud83d\udea8 Ryan Rollins: OUT",
-   "body": "Ryan Rollins is OUT. He's in your lineup today. Swap in Jaylen Brown (39 avg), he plays today.\nRollins (illness) is out for Sunday's game against the Hawks.",
-   "prio": 5
-  },
-  {
-   "at": "2026-11-15T18:20-06:00",
-   "title": "\ud83c\udd93 Just dropped: Nic Claxton",
-   "body": "Nic Claxton (CHI, 30.3 avg) is now available, on waivers until Tue 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
   }
  ],
- "at": "2026-12-05T12:56-06:00",
+ "at": "2026-12-05T18:55-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
