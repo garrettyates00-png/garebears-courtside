@@ -48,9 +48,9 @@
   4351852,
   4395723,
   4431679,
+  4431736,
   4431785,
   4432241,
-  4432582,
   4432810,
   4437244,
   4592691,
@@ -184,7 +184,8 @@
   "r|2026-12-05|8|ADD:Kris Murray|DROP:Kevin Porter Jr.",
   "r|2026-12-05|8|ADD:Ryan Rollins|DROP:Kris Murray",
   "r|2026-12-06|4|ADD:Alex Caruso|DROP:Scoot Henderson",
-  "r|2026-12-06|4|ADD:Derrick Jones Jr.|DROP:Paul Reed"
+  "r|2026-12-06|4|ADD:Derrick Jones Jr.|DROP:Paul Reed",
+  "r|2026-12-06|7|ADD:Brayden Burries|DROP:Toumani Camara"
  ],
  "seeded": true,
  "log": [
@@ -549,7 +550,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-06T02:46-06:00",
+ "at": "2026-12-06T11:48-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
