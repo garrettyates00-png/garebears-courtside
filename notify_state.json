@@ -38,7 +38,6 @@
   2530530,
   2583632,
   2991070,
-  2991350,
   3032979,
   3064482,
   3133628,
@@ -51,15 +50,16 @@
   4431679,
   4431785,
   4432241,
+  4432582,
   4432810,
   4437244,
-  4591725,
   4592691,
   4593125,
   4594327,
   4600663,
   4601023,
   4683634,
+  4683678,
   4683688,
   4683766,
   4684793,
@@ -181,7 +181,10 @@
   "r|2026-12-03|7|ADD:Toumani Camara|DROP:Daniss Jenkins",
   "r|2026-12-04|10|ADD:Luguentz Dort|DROP:Pelle Larsson",
   "r|2026-12-05|7|ADD:Daniss Jenkins|DROP:Myles Turner",
-  "r|2026-12-05|8|ADD:Kris Murray|DROP:Kevin Porter Jr."
+  "r|2026-12-05|8|ADD:Kris Murray|DROP:Kevin Porter Jr.",
+  "r|2026-12-05|8|ADD:Ryan Rollins|DROP:Kris Murray",
+  "r|2026-12-06|4|ADD:Alex Caruso|DROP:Scoot Henderson",
+  "r|2026-12-06|4|ADD:Derrick Jones Jr.|DROP:Paul Reed"
  ],
  "seeded": true,
  "log": [
@@ -546,7 +549,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-05T18:55-06:00",
+ "at": "2026-12-06T02:46-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
