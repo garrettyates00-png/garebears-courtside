@@ -253,5 +253,17 @@
   "result": "L",
   "profit": -100,
   "final": "107-108"
+ },
+ {
+  "id": "401937103",
+  "date": "2026-12-08T00:00Z",
+  "opp": "MIA",
+  "home": true,
+  "kind": "spread",
+  "side": "them",
+  "line": 1.5,
+  "edge": 3.2,
+  "price": -110,
+  "made": "2026-12-07T02:54:27.320653+00:00"
  }
 ]
