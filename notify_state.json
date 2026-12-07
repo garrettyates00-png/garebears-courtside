@@ -4,7 +4,7 @@
   "3908809": "",
   "4066261": "",
   "3917376": "OUT",
-  "4066328": "DAY_TO_DAY",
+  "4066328": "",
   "3064514": "",
   "4279888": "",
   "2595516": "OUT",
@@ -189,6 +189,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-06T18:06-06:00",
+   "title": "Jarrett Allen: back to full health",
+   "body": "Jarrett Allen is back to full health.\nAllen (oblique) will play in Sunday's game against the Magic, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "prio": 3
+  },
   {
    "at": "2026-12-05T18:55-06:00",
    "title": "Jarrett Allen: day-to-day",
@@ -542,15 +548,9 @@
    "title": "\ud83d\udcc8 Pickup: +45 this week",
    "body": "Add Josh Hart (NY, 3 games from Wed), drop Keegan Murray. About +45 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-11-15T18:20-06:00",
-   "title": "Donovan Mitchell: back to full health",
-   "body": "Donovan Mitchell is back to full health.\nMitchell (knee) has been ruled out for Saturday's game against the Mavericks.",
-   "prio": 3
   }
  ],
- "at": "2026-12-06T11:48-06:00",
+ "at": "2026-12-06T18:06-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
