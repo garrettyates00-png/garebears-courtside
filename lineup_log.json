@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-07",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 7, 2:00 PM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-07",
   "status": "saved",
   "moved": [
    "Andrew Wiggins: BE to UTIL, plays today (24.5 proj)",
@@ -333,18 +342,5 @@
   "at": "Nov 26, 8:20 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-25",
-  "status": "error",
-  "moved": [
-   "Darryn Peterson: BE to UTIL",
-   "Ivica Zubac: BE to C",
-   "John Collins: BE to UTIL"
-  ],
-  "error": "Bam Adebayo's game has started, so he can't move; Jaylen Brown's game has started, so he can't move; Andrew Wiggins's game has started, so he can't move",
-  "at": "Nov 25, 5:11 PM CT",
-  "src": "button",
-  "pass": ""
  }
 ]
