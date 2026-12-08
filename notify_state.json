@@ -28,7 +28,8 @@
  "stream": {
   "8|4437244|3908845": "2026-12-07",
   "8|4600663|3147657": "2026-12-07",
-  "8|4351852|5041955": "2026-12-07"
+  "8|4351852|5041955": "2026-12-07",
+  "8|4600663|3059319": "2026-12-08"
  },
  "fa_ids": [
   6478,
@@ -43,7 +44,6 @@
   3135045,
   4066262,
   4277811,
-  4278129,
   4351852,
   4395723,
   4397014,
@@ -64,6 +64,7 @@
   4683688,
   4683766,
   4684793,
+  4711272,
   4845374,
   4873153,
   4896372,
@@ -188,10 +189,23 @@
   "r|2026-12-06|7|ADD:Brayden Burries|DROP:Toumani Camara",
   "r|2026-12-07|10|ADD:Kelly Oubre Jr.|DROP:Luguentz Dort",
   "r|2026-12-07|4|ADD:Collin Murray-Boyles|DROP:Quentin Grimes",
-  "r|2026-12-07|8|ADD:Buddy Hield|DROP:Ryan Rollins"
+  "r|2026-12-07|8|ADD:Buddy Hield|DROP:Ryan Rollins",
+  "r|2026-12-07|8|ADD:Kris Murray|DROP:Buddy Hield"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-08T01:36-06:00",
+   "title": "\ud83d\udcc8 Pickup: +42 this week",
+   "body": "Add Zach Edey (MEM, 2 games from today), drop Andrew Wiggins. About +42 points this week.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-08T01:36-06:00",
+   "title": "\ud83c\udd93 Just dropped: Reed Sheppard",
+   "body": "Reed Sheppard (HOU, 29.9 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
+   "prio": 3
+  },
   {
    "at": "2026-12-07T15:46-06:00",
    "title": "\ud83d\udcc8 Pickup: +43 this week",
@@ -539,21 +553,9 @@
    "title": "\ud83d\udcc8 Pickup: +44 this week",
    "body": "Add Josh Hart (NY, 3 games from Wed), drop John Collins. About +44 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-11-17T03:06-06:00",
-   "title": "\ud83c\udd93 Just dropped: Keegan Murray",
-   "body": "Keegan Murray (SAC, 29.3 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-17T03:06-06:00",
-   "title": "\ud83d\udc40 Angel Reese made a move",
-   "body": "Your opponent added Trey Murphy III.",
-   "prio": 2
   }
  ],
- "at": "2026-12-07T15:46-06:00",
+ "at": "2026-12-08T01:36-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
