@@ -4,6 +4,15 @@
   "status": "ok",
   "moved": [],
   "note": "Lineup was already optimal.",
+  "at": "Dec 9, 11:20 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-09",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
   "at": "Dec 9, 1:58 AM CT",
   "src": "schedule",
   "pass": "early"
@@ -327,14 +336,5 @@
   "at": "Nov 28, 1:35 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-27",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 27, 10:52 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
