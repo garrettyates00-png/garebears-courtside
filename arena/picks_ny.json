@@ -313,5 +313,17 @@
   "result": "L",
   "profit": -100,
   "final": "112-115"
+ },
+ {
+  "id": "401937107",
+  "date": "2026-12-11T00:00Z",
+  "opp": "CHA",
+  "home": false,
+  "kind": "total",
+  "side": "under",
+  "line": 207.5,
+  "edge": 6.3,
+  "price": -110,
+  "made": "2026-12-10T19:52:34.241622+00:00"
  }
 ]
