@@ -7,7 +7,7 @@
   "4066328": "",
   "3064514": "",
   "4279888": "",
-  "2595516": "OUT",
+  "2595516": "",
   "4684742": "",
   "5041955": "",
   "5160992": "",
@@ -197,6 +197,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-10T02:14-06:00",
+   "title": "Norman Powell: back to full health",
+   "body": "Norman Powell is back to full health.\nPowell (hamstring) is off the injury report for Thursday's game against Orlando.",
+   "prio": 3
+  },
   {
    "at": "2026-12-08T22:43-06:00",
    "title": "\ud83d\udcc8 Pickup: +13 this week",
@@ -550,15 +556,9 @@
    "title": "\ud83d\udc40 Angel Reese made a move",
    "body": "Your opponent added Kevin Huerter.",
    "prio": 2
-  },
-  {
-   "at": "2026-11-17T03:06-06:00",
-   "title": "Bam Adebayo: day-to-day",
-   "body": "Bam Adebayo is day-to-day.\nCoach Erik Spoelstra stated after Monday's 128-110 win over Houston that the team held Adebayo (hip) out of the second half in an effort to be proactive, and the injury isn't expected to be a long-term issue, Anthony Chiang of the Miami Her",
-   "prio": 3
   }
  ],
- "at": "2026-12-09T12:50-06:00",
+ "at": "2026-12-10T02:14-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
