@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-10",
+  "status": "error",
+  "moved": [
+   "Payton Pritchard: SG to BE, slot needed for a player with a game",
+   "Andrew Wiggins: UTIL to BE, lower projection than today's starters",
+   "Mikal Bridges: BE to SG, plays today (27.3 proj)",
+   "Josh Hart: BE to UTIL, plays today (30.1 proj)"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 10, 1:06 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-09",
   "status": "ok",
   "moved": [],
@@ -322,18 +336,6 @@
    "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
   ],
   "at": "Nov 28, 9:43 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-11-28",
-  "status": "error",
-  "moved": [
-   "Alex Sarr: BE to UTIL, plays today (32.4 proj)",
-   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Nov 28, 1:35 AM CT",
   "src": "schedule",
   "pass": "early"
  }
