@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-10",
+  "status": "error",
+  "moved": [
+   "Norman Powell: IR to SG",
+   "Mikal Bridges: SG to BE"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Too many players on roster (maximum 15).\"],\"details\":[{\"message\":\"Too many players on roster (maximum 15).\",\"shortMessage\":\"Too many players on roster (maximum 15).\",\"resolution\":\"You must drop at least 1 player to clear your roster for the incoming player.\",\"type\":\"TRAN_ROSTER_LIMIT_E",
+  "at": "Dec 10, 5:34 PM CT",
+  "src": "button",
+  "pass": ""
+ },
+ {
+  "date": "2026-12-10",
   "status": "ok",
   "moved": [],
   "note": "Lineup was already optimal.",
@@ -332,14 +344,5 @@
   "at": "Nov 30, 7:23 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-11-29",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Nov 29, 10:30 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
