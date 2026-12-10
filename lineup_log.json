@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-10",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 10, 12:53 PM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-10",
   "status": "saved",
   "moved": [
    "Payton Pritchard: SG to BE, slot needed for a player with a game",
@@ -332,18 +341,5 @@
   "at": "Nov 29, 10:30 AM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-11-29",
-  "status": "saved",
-  "moved": [
-   "Jarrett Allen: BE to UTIL, plays today (35.0 proj)",
-   "Alex Sarr: UTIL to BE, slot needed for a player with a game",
-   "Andrew Wiggins: BE to UTIL, plays today (24.9 proj)",
-   "Ivica Zubac: UTIL to BE, slot needed for a player with a game"
-  ],
-  "at": "Nov 29, 6:29 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
