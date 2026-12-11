@@ -34,6 +34,7 @@
   "8|4591725|3908845": "2026-12-08"
  },
  "fa_ids": [
+  6440,
   6478,
   6589,
   2490149,
@@ -72,7 +73,6 @@
   4896372,
   5061589,
   5101761,
-  5107173,
   5254165
  ],
  "tx": [
@@ -193,7 +193,9 @@
   "r|2026-12-07|4|ADD:Collin Murray-Boyles|DROP:Quentin Grimes",
   "r|2026-12-07|8|ADD:Buddy Hield|DROP:Ryan Rollins",
   "r|2026-12-07|8|ADD:Kris Murray|DROP:Buddy Hield",
-  "r|2026-12-09|8|ADD:Toumani Camara|DROP:Kris Murray"
+  "r|2026-12-09|8|ADD:Toumani Camara|DROP:Kris Murray",
+  "r|2026-12-10|1|ADD:Danny Wolf|DROP:Meleek Thomas",
+  "r|2026-12-11|8|ADD:Kevin Porter Jr.|DROP:Tobias Harris"
  ],
  "seeded": true,
  "log": [
@@ -558,7 +560,7 @@
    "prio": 2
   }
  ],
- "at": "2026-12-10T19:57-06:00",
+ "at": "2026-12-11T12:00-06:00",
  "on": false,
  "lineup_day": "2026-11-28"
 }
