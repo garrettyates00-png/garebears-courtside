@@ -298,5 +298,17 @@
   "result": "L",
   "profit": -100,
   "final": "115-102"
+ },
+ {
+  "id": "401910096",
+  "date": "2026-12-13T02:30Z",
+  "opp": "UTAH",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": 6.5,
+  "edge": 5.4,
+  "price": -110,
+  "made": "2026-12-12T03:46:34.367549+00:00"
  }
 ]
