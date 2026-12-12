@@ -200,6 +200,12 @@
  "seeded": true,
  "log": [
   {
+   "at": "2026-12-12T00:06-06:00",
+   "title": "Lineup check",
+   "body": "Julius Randle doesn't play today but is in your lineup. Andrew Wiggins is on your bench and plays today. (3 starters aren't playing, 1 bench players are.)",
+   "prio": 4
+  },
+  {
    "at": "2026-12-10T02:14-06:00",
    "title": "Norman Powell: back to full health",
    "body": "Norman Powell is back to full health.\nPowell (hamstring) is off the injury report for Thursday's game against Orlando.",
@@ -552,15 +558,9 @@
    "title": "\ud83c\udd93 Just dropped: Peyton Watson",
    "body": "Peyton Watson (CLE, 29.3 avg) is now available, on waivers until Thu 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 3
-  },
-  {
-   "at": "2026-11-17T12:30-06:00",
-   "title": "\ud83d\udc40 Angel Reese made a move",
-   "body": "Your opponent added Kevin Huerter.",
-   "prio": 2
   }
  ],
- "at": "2026-12-11T12:00-06:00",
+ "at": "2026-12-12T00:06-06:00",
  "on": false,
- "lineup_day": "2026-11-28"
+ "lineup_day": "2026-12-12"
 }
