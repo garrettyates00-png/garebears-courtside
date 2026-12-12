@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-12",
+  "status": "error",
+  "moved": [
+   "Andrew Wiggins: BE to UTIL, plays today (24.9 proj)",
+   "Ivica Zubac: UTIL to BE, slot needed for a player with a game"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 12, 1:48 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-11",
   "status": "ok",
   "moved": [],
@@ -324,22 +336,6 @@
   ],
   "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
   "at": "Dec 1, 1:54 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-12-01",
-  "status": "error",
-  "moved": [
-   "Ja Morant: BE to PG, plays today (36.9 proj)",
-   "Alex Sarr: UTIL to BE, slot needed for a player with a game",
-   "Payton Pritchard: PG to BE, slot needed for a player with a game",
-   "Andrew Wiggins: BE to F, plays today (24.8 proj)",
-   "Ivica Zubac: BE to UTIL, plays today (32.3 proj)",
-   "John Collins: F to BE, slot needed for a player with a game"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Dec 1, 1:11 AM CT",
   "src": "schedule",
   "pass": "early"
  }
