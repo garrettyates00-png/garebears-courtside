@@ -200,7 +200,7 @@
  "seeded": true,
  "log": [
   {
-   "at": "2026-12-12T00:06-06:00",
+   "at": "2026-12-12T00:07-06:00",
    "title": "Lineup check",
    "body": "Julius Randle doesn't play today but is in your lineup. Andrew Wiggins is on your bench and plays today. (3 starters aren't playing, 1 bench players are.)",
    "prio": 4
@@ -560,7 +560,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-12T00:06-06:00",
+ "at": "2026-12-12T00:07-06:00",
  "on": false,
  "lineup_day": "2026-12-12"
 }
