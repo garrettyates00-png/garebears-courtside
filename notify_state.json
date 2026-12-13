@@ -11,7 +11,7 @@
   "4684742": "",
   "5041955": "",
   "5160992": "",
-  "4066354": "",
+  "4066354": "OUT",
   "3059319": "",
   "4017837": "",
   "3147657": "",
@@ -204,6 +204,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-13T14:27-06:00",
+   "title": "Payton Pritchard: OUT",
+   "body": "Payton Pritchard is OUT.\nPritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+   "prio": 3
+  },
   {
    "at": "2026-12-12T19:30-06:00",
    "title": "Norman Powell: OUT",
@@ -557,15 +563,9 @@
    "title": "\ud83d\udc40 Angel Reese made a move",
    "body": "Your opponent added Alex Caruso.",
    "prio": 2
-  },
-  {
-   "at": "2026-11-17T19:16-06:00",
-   "title": "Jaylen Brown: OUT",
-   "body": "Jaylen Brown is OUT.\nBrown is out for Wednesday's game against the Magic with a left hamstring strain.",
-   "prio": 3
   }
  ],
- "at": "2026-12-13T08:59-06:00",
+ "at": "2026-12-13T14:27-06:00",
  "on": false,
  "lineup_day": "2026-12-12"
 }
