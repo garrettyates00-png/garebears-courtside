@@ -7,7 +7,7 @@
   "4066328": "",
   "3064514": "",
   "4279888": "",
-  "2595516": "",
+  "2595516": "OUT",
   "4684742": "",
   "5041955": "",
   "5160992": "",
@@ -31,7 +31,8 @@
   "8|4351852|5041955": "2026-12-07",
   "8|4600663|3059319": "2026-12-08",
   "8|4437244|3059319": "2026-12-08",
-  "8|4591725|3908845": "2026-12-08"
+  "8|4591725|3908845": "2026-12-08",
+  "8|4437244|5041955": "2026-12-12"
  },
  "fa_ids": [
   6440,
@@ -41,6 +42,7 @@
   2528210,
   2530530,
   2991070,
+  2991350,
   3032979,
   3064482,
   3133628,
@@ -59,7 +61,6 @@
   4591725,
   4592691,
   4593125,
-  4594327,
   4600663,
   4601023,
   4683634,
@@ -195,10 +196,25 @@
   "r|2026-12-07|8|ADD:Kris Murray|DROP:Buddy Hield",
   "r|2026-12-09|8|ADD:Toumani Camara|DROP:Kris Murray",
   "r|2026-12-10|1|ADD:Danny Wolf|DROP:Meleek Thomas",
-  "r|2026-12-11|8|ADD:Kevin Porter Jr.|DROP:Tobias Harris"
+  "r|2026-12-11|8|ADD:Kevin Porter Jr.|DROP:Tobias Harris",
+  "r|2026-12-12|4|ADD:Keegan Murray|DROP:Landry Shamet",
+  "r|2026-12-12|4|ADD:Landry Shamet",
+  "r|2026-12-12|4|ADD:Ousmane Dieng|DROP:Alex Caruso"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-12T19:30-06:00",
+   "title": "Norman Powell: OUT",
+   "body": "Norman Powell is OUT.\nPowell (hamstring management) is out for Sunday's game against the Rockets.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-12T19:30-06:00",
+   "title": "\ud83d\udcc8 Pickup: +32 this week",
+   "body": "Add Jalen Green (NO, 1 games from Sun), drop Darryn Peterson. About +32 points this week.",
+   "prio": 4
+  },
   {
    "at": "2026-12-12T00:07-06:00",
    "title": "Lineup check",
@@ -546,21 +562,9 @@
    "title": "Jaylen Brown: OUT",
    "body": "Jaylen Brown is OUT.\nBrown is out for Wednesday's game against the Magic with a left hamstring strain.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-17T19:16-06:00",
-   "title": "Ryan Rollins: back to full health",
-   "body": "Ryan Rollins is back to full health.",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-17T12:30-06:00",
-   "title": "\ud83c\udd93 Just dropped: Peyton Watson",
-   "body": "Peyton Watson (CLE, 29.3 avg) is now available, on waivers until Thu 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
   }
  ],
- "at": "2026-12-12T13:38-06:00",
+ "at": "2026-12-12T19:30-06:00",
  "on": false,
  "lineup_day": "2026-12-12"
 }
