@@ -1,6 +1,19 @@
 [
  {
   "date": "2026-12-14",
+  "status": "saved",
+  "moved": [
+   "Jarrett Allen: UTIL to BE, slot needed for a player with a game",
+   "Andrew Wiggins: BE to UTIL, plays today (24.8 proj)",
+   "Ivica Zubac: UTIL to BE, slot needed for a player with a game",
+   "Mikal Bridges: BE to UTIL, plays today (28.2 proj)"
+  ],
+  "at": "Dec 14, 2:17 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-14",
   "status": "error",
   "moved": [
    "Jarrett Allen: UTIL to BE, slot needed for a player with a game",
@@ -338,14 +351,5 @@
   "at": "Dec 4, 5:26 PM CT",
   "src": "button",
   "pass": ""
- },
- {
-  "date": "2026-12-04",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 4, 11:22 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
