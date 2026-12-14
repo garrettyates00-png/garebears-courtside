@@ -3,6 +3,18 @@
   "date": "2026-12-14",
   "status": "saved",
   "moved": [
+   "Ja Morant: PG to BE, slot needed for a player with a game",
+   "Norman Powell: BE to G, plays today (32.1 proj)",
+   "Darryn Peterson: G to PG, plays today (30.9 proj)"
+  ],
+  "at": "Dec 14, 1:59 PM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-14",
+  "status": "saved",
+  "moved": [
    "Jarrett Allen: UTIL to BE, slot needed for a player with a game",
    "Andrew Wiggins: BE to UTIL, plays today (24.8 proj)",
    "Ivica Zubac: UTIL to BE, slot needed for a player with a game",
@@ -339,17 +351,5 @@
   "at": "Dec 5, 3:47 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-04",
-  "status": "saved",
-  "moved": [
-   "Jaylen Brown: BE to UTIL",
-   "Ivica Zubac: UTIL to BE"
-  ],
-  "custom": true,
-  "at": "Dec 4, 5:26 PM CT",
-  "src": "button",
-  "pass": ""
  }
 ]
