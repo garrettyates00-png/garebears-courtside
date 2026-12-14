@@ -7,7 +7,7 @@
   "4066328": "",
   "3064514": "",
   "4279888": "",
-  "2595516": "OUT",
+  "2595516": "",
   "4684742": "",
   "5041955": "",
   "5160992": "",
@@ -26,13 +26,9 @@
   "4437244": 32.4
  },
  "stream": {
-  "8|4437244|3908845": "2026-12-07",
-  "8|4600663|3147657": "2026-12-07",
-  "8|4351852|5041955": "2026-12-07",
-  "8|4600663|3059319": "2026-12-08",
-  "8|4437244|3059319": "2026-12-08",
-  "8|4591725|3908845": "2026-12-08",
-  "8|4437244|5041955": "2026-12-12"
+  "9|4437244|3147657": "2026-12-14",
+  "9|4591725|3062679": "2026-12-14",
+  "9|4600663|3059319": "2026-12-14"
  },
  "fa_ids": [
   6440,
@@ -200,10 +196,36 @@
   "r|2026-12-12|4|ADD:Keegan Murray|DROP:Landry Shamet",
   "r|2026-12-12|4|ADD:Landry Shamet",
   "r|2026-12-12|4|ADD:Ousmane Dieng|DROP:Alex Caruso",
-  "r|2026-12-12|8|ADD:Jordan Poole|DROP:Kevin Porter Jr."
+  "r|2026-12-12|8|ADD:Jordan Poole|DROP:Kevin Porter Jr.",
+  "r|2026-12-14|4|ADD:Charles Bassey",
+  "r|2026-12-14|7|ADD:Brayden Burries"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-14T17:24-06:00",
+   "title": "Norman Powell: back to full health",
+   "body": "Norman Powell is back to full health.\nPowell (hamstring) isn't listed on the injury report for Monday's game against Miami.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-14T17:24-06:00",
+   "title": "\ud83d\udcc8 Pickup: +41 this week",
+   "body": "Add Jalen Green (NO, 3 games from Tue), drop Mikal Bridges. About +41 points this week, about 5 less after that.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-14T17:24-06:00",
+   "title": "\ud83d\udcc8 Pickup: +37 this week",
+   "body": "Add Ryan Rollins (MIL, 3 games from Tue), drop Josh Hart. About +37 points this week, about 15 less after that.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-14T17:24-06:00",
+   "title": "\ud83d\udcc8 Pickup: +18 this week",
+   "body": "Add Zach Edey (MEM, 3 games from Tue), drop Andrew Wiggins. About +18 points this week.",
+   "prio": 4
+  },
   {
    "at": "2026-12-13T14:27-06:00",
    "title": "Payton Pritchard: OUT",
@@ -539,33 +561,9 @@
    "title": "\u2705 Your move went through",
    "body": "Added Josh Hart \u00b7 Dropped Ryan Rollins",
    "prio": 3
-  },
-  {
-   "at": "2026-11-19T01:51-06:00",
-   "title": "\ud83d\udc40 Angel Reese made a move",
-   "body": "Your opponent added Kyle Kuzma.",
-   "prio": 2
-  },
-  {
-   "at": "2026-11-18T18:15-06:00",
-   "title": "Bam Adebayo: back to full health",
-   "body": "Bam Adebayo is back to full health.\nAdebayo (hip) is available for Wednesday's game against the Bucks.",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-18T18:15-06:00",
-   "title": "Ryan Rollins: OUT",
-   "body": "Ryan Rollins is OUT.\nRollins (illness) has been ruled out for Wednesday's game at Miami.",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-17T22:38-06:00",
-   "title": "\ud83d\udc40 Angel Reese made a move",
-   "body": "Your opponent added Alex Caruso.",
-   "prio": 2
   }
  ],
- "at": "2026-12-13T23:36-06:00",
+ "at": "2026-12-14T17:24-06:00",
  "on": false,
  "lineup_day": "2026-12-12"
 }
