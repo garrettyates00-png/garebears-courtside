@@ -1,6 +1,19 @@
 [
  {
   "date": "2026-12-15",
+  "status": "saved",
+  "moved": [
+   "Jarrett Allen: BE to UTIL, plays today (35.6 proj)",
+   "Ja Morant: BE to PG, plays today (33.7 proj)",
+   "Darryn Peterson: PG to BE, slot needed for a player with a game",
+   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
+  ],
+  "at": "Dec 15, 4:20 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-15",
   "status": "error",
   "moved": [
    "Jarrett Allen: BE to UTIL, plays today (35.6 proj)",
@@ -345,14 +358,5 @@
   "at": "Dec 6, 2:46 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-05",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 5, 10:35 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
