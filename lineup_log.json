@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-15",
+  "status": "error",
+  "moved": [
+   "Jarrett Allen: BE to UTIL, plays today (35.6 proj)",
+   "Ja Morant: BE to PG, plays today (33.7 proj)",
+   "Darryn Peterson: PG to BE, slot needed for a player with a game",
+   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 15, 1:57 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-14",
   "status": "saved",
   "moved": [
@@ -340,16 +354,5 @@
   "at": "Dec 5, 10:35 AM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-12-05",
-  "status": "saved",
-  "moved": [
-   "Jaylen Brown: UTIL to BE, out",
-   "John Collins: BE to UTIL, plays today (27.4 proj)"
-  ],
-  "at": "Dec 5, 3:47 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
