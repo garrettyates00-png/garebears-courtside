@@ -9,9 +9,9 @@
   "4279888": "",
   "2595516": "",
   "4684742": "",
-  "5041955": "",
+  "5041955": "DAY_TO_DAY",
   "5160992": "",
-  "4066354": "OUT",
+  "4066354": "DAY_TO_DAY",
   "3059319": "",
   "4017837": "",
   "3147657": "",
@@ -28,7 +28,9 @@
  "stream": {
   "9|4437244|3147657": "2026-12-14",
   "9|4591725|3062679": "2026-12-14",
-  "9|4600663|3059319": "2026-12-14"
+  "9|4600663|3059319": "2026-12-14",
+  "9|4437244|4066354": "2026-12-15",
+  "9|6440|5041955": "2026-12-15"
  },
  "fa_ids": [
   6440,
@@ -42,7 +44,6 @@
   3032979,
   3064482,
   3133628,
-  3135045,
   4066262,
   4277811,
   4278129,
@@ -70,6 +71,7 @@
   4896372,
   5061589,
   5101761,
+  5107173,
   5254165
  ],
  "tx": [
@@ -197,11 +199,38 @@
   "r|2026-12-12|4|ADD:Landry Shamet",
   "r|2026-12-12|4|ADD:Ousmane Dieng|DROP:Alex Caruso",
   "r|2026-12-12|8|ADD:Jordan Poole|DROP:Kevin Porter Jr.",
+  "r|2026-12-14|10|ADD:Grayson Allen|DROP:Kyle Kuzma",
   "r|2026-12-14|4|ADD:Charles Bassey",
-  "r|2026-12-14|7|ADD:Brayden Burries"
+  "r|2026-12-14|7|ADD:Brayden Burries",
+  "r|2026-12-15|1|ADD:Brice Sensabaugh|DROP:Danny Wolf",
+  "r|2026-12-15|1|ADD:De'Anthony Melton"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-15T11:00-06:00",
+   "title": "Darryn Peterson: day-to-day",
+   "body": "Darryn Peterson is day-to-day.\nLaMelo Ball gets a flagrant for tripping Darryn Peterson",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-15T11:00-06:00",
+   "title": "Payton Pritchard: day-to-day",
+   "body": "Payton Pritchard is day-to-day.\nPritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-15T11:00-06:00",
+   "title": "\ud83d\udcc8 Pickup: +20 this week",
+   "body": "Add Jalen Green (NO, 3 games from today), drop Payton Pritchard. About +20 points this week.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-15T11:00-06:00",
+   "title": "\ud83d\udcc8 Pickup: +17 this week",
+   "body": "Add Tobias Harris (SA, 4 games from today), drop Darryn Peterson. About +17 points this week.",
+   "prio": 4
+  },
   {
    "at": "2026-12-14T17:24-06:00",
    "title": "Norman Powell: back to full health",
@@ -537,33 +566,9 @@
    "title": "\ud83d\udc40 Angel Reese made a move",
    "body": "Your opponent added Keegan Murray.",
    "prio": 2
-  },
-  {
-   "at": "2026-11-19T17:46-06:00",
-   "title": "\ud83d\udc40 Angel Reese made a move",
-   "body": "Your opponent added Jerami Grant.",
-   "prio": 2
-  },
-  {
-   "at": "2026-11-19T11:18-06:00",
-   "title": "\u2b06\ufe0f Upgrade: Ryan Rollins",
-   "body": "Ryan Rollins (MIL, 31.9 avg) is a on waivers, clears Fri 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 4
-  },
-  {
-   "at": "2026-11-19T01:51-06:00",
-   "title": "Lineup check",
-   "body": "Donovan Mitchell doesn't play today but is in your lineup. Mikal Bridges is on your bench and plays today. (11 starters aren't playing, 1 bench players are.)",
-   "prio": 4
-  },
-  {
-   "at": "2026-11-19T01:51-06:00",
-   "title": "\u2705 Your move went through",
-   "body": "Added Josh Hart \u00b7 Dropped Ryan Rollins",
-   "prio": 3
   }
  ],
- "at": "2026-12-14T17:24-06:00",
+ "at": "2026-12-15T11:00-06:00",
  "on": false,
  "lineup_day": "2026-12-12"
 }
