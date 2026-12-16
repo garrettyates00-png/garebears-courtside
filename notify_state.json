@@ -9,8 +9,8 @@
   "4279888": "",
   "2595516": "",
   "4684742": "",
-  "5041955": "DAY_TO_DAY",
-  "5160992": "",
+  "5041955": "OUT",
+  "5160992": "DAY_TO_DAY",
   "4066354": "DAY_TO_DAY",
   "3059319": "",
   "4017837": "",
@@ -207,6 +207,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-15T18:46-06:00",
+   "title": "Darryn Peterson: OUT",
+   "body": "Darryn Peterson is OUT.\nPeterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-15T18:46-06:00",
+   "title": "Alex Sarr: day-to-day",
+   "body": "Alex Sarr is day-to-day.\nSarr (foot) is questionable for Wednesday's game against the Celtics.",
+   "prio": 3
+  },
   {
    "at": "2026-12-15T11:00-06:00",
    "title": "Darryn Peterson: day-to-day",
@@ -554,21 +566,9 @@
    "title": "Lineup check",
    "body": "Bam Adebayo doesn't play today but is in your lineup. John Collins is on your bench and plays today. (4 starters aren't playing, 2 bench players are.)",
    "prio": 4
-  },
-  {
-   "at": "2026-11-20T01:00-06:00",
-   "title": "\ud83c\udd93 Just dropped: Derik Queen",
-   "body": "Derik Queen (NO, 30.5 avg) is now available, on waivers until Sat 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-20T01:00-06:00",
-   "title": "\ud83d\udc40 Angel Reese made a move",
-   "body": "Your opponent added Keegan Murray.",
-   "prio": 2
   }
  ],
- "at": "2026-12-15T11:00-06:00",
+ "at": "2026-12-15T18:46-06:00",
  "on": false,
  "lineup_day": "2026-12-12"
 }
