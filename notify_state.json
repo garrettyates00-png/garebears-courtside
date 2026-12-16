@@ -10,8 +10,8 @@
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
-  "5160992": "DAY_TO_DAY",
-  "4066354": "DAY_TO_DAY",
+  "5160992": "",
+  "4066354": "",
   "3059319": "",
   "4017837": "",
   "3147657": "",
@@ -208,6 +208,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-16T12:52-06:00",
+   "title": "Alex Sarr: back to full health",
+   "body": "Alex Sarr is back to full health.\nSarr (foot) is questionable for Wednesday's game against the Celtics.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-16T12:52-06:00",
+   "title": "Payton Pritchard: back to full health",
+   "body": "Payton Pritchard is back to full health.\nPritchard is available for Wednesday's game against the Wizards, Bobby Manning of CLNS Media reports.",
+   "prio": 3
+  },
   {
    "at": "2026-12-16T01:59-06:00",
    "title": "Lineup check",
@@ -555,21 +567,9 @@
    "title": "Norman Powell: day-to-day",
    "body": "Norman Powell is day-to-day.\nPowell tallied 16 points (7-18 FG, 1-5 3Pt, 1-2 FT), three rebounds, two assists and one steal in 33 minutes during Friday's 98-84 loss to Washington.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-21T13:44-06:00",
-   "title": "\ud83c\udd93 Just dropped: Quentin Grimes",
-   "body": "Quentin Grimes (LAL, 28.1 avg) is now available, on waivers until Mon 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-20T20:45-06:00",
-   "title": "\ud83d\udcc8 Pickup: +30 this week",
-   "body": "Add Mitchell Robinson (BOS, 2 games from Sat), drop Darryn Peterson. About +30 points this week.",
-   "prio": 4
   }
  ],
- "at": "2026-12-16T01:59-06:00",
+ "at": "2026-12-16T12:52-06:00",
  "on": false,
  "lineup_day": "2026-12-16"
 }
