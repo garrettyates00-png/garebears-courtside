@@ -209,6 +209,12 @@
  "seeded": true,
  "log": [
   {
+   "at": "2026-12-16T01:59-06:00",
+   "title": "Lineup check",
+   "body": "Ja Morant doesn't play today but is in your lineup. Ivica Zubac is on your bench and plays today.",
+   "prio": 4
+  },
+  {
    "at": "2026-12-15T18:46-06:00",
    "title": "Darryn Peterson: OUT",
    "body": "Darryn Peterson is OUT.\nPeterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
@@ -561,15 +567,9 @@
    "title": "\ud83d\udcc8 Pickup: +30 this week",
    "body": "Add Mitchell Robinson (BOS, 2 games from Sat), drop Darryn Peterson. About +30 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-11-20T01:00-06:00",
-   "title": "Lineup check",
-   "body": "Bam Adebayo doesn't play today but is in your lineup. John Collins is on your bench and plays today. (4 starters aren't playing, 2 bench players are.)",
-   "prio": 4
   }
  ],
- "at": "2026-12-15T23:53-06:00",
+ "at": "2026-12-16T01:59-06:00",
  "on": false,
- "lineup_day": "2026-12-12"
+ "lineup_day": "2026-12-16"
 }
