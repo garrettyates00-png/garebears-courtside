@@ -33,12 +33,12 @@
   "9|6440|5041955": "2026-12-15"
  },
  "fa_ids": [
-  6440,
   6478,
   6589,
   2490149,
   2528210,
   2530530,
+  2583632,
   2991070,
   2991350,
   3032979,
@@ -203,7 +203,8 @@
   "r|2026-12-14|4|ADD:Charles Bassey",
   "r|2026-12-14|7|ADD:Brayden Burries",
   "r|2026-12-15|1|ADD:Brice Sensabaugh|DROP:Danny Wolf",
-  "r|2026-12-15|1|ADD:De'Anthony Melton"
+  "r|2026-12-15|1|ADD:De'Anthony Melton",
+  "r|2026-12-15|8|ADD:Tobias Harris|DROP:Jordan Poole"
  ],
  "seeded": true,
  "log": [
@@ -568,7 +569,7 @@
    "prio": 4
   }
  ],
- "at": "2026-12-15T18:46-06:00",
+ "at": "2026-12-15T23:53-06:00",
  "on": false,
  "lineup_day": "2026-12-12"
 }
