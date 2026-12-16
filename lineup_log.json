@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-16",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 16, 11:27 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-16",
   "status": "saved",
   "moved": [
    "Donovan Mitchell: UTIL to PG, plays today (45.5 proj)",
@@ -351,14 +360,5 @@
   "at": "Dec 8, 12:54 PM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-12-08",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 8, 12:32 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
