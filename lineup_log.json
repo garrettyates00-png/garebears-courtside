@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-16",
+  "status": "error",
+  "moved": [
+   "Donovan Mitchell: UTIL to PG, plays today (45.5 proj)",
+   "Ja Morant: PG to BE, slot needed for a player with a game",
+   "Ivica Zubac: BE to UTIL, plays today (33.5 proj)"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 16, 1:26 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-15",
   "status": "ok",
   "moved": [],
@@ -345,14 +358,5 @@
   "at": "Dec 7, 1:57 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-06",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 6, 10:35 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
