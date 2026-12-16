@@ -1,6 +1,18 @@
 [
  {
   "date": "2026-12-16",
+  "status": "saved",
+  "moved": [
+   "Donovan Mitchell: UTIL to PG, plays today (45.5 proj)",
+   "Ja Morant: PG to BE, slot needed for a player with a game",
+   "Ivica Zubac: BE to UTIL, plays today (33.5 proj)"
+  ],
+  "at": "Dec 16, 2:09 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-16",
   "status": "error",
   "moved": [
    "Donovan Mitchell: UTIL to PG, plays today (45.5 proj)",
@@ -348,14 +360,5 @@
   "at": "Dec 8, 12:32 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-07",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 7, 2:00 PM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
