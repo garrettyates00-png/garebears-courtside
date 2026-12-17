@@ -209,6 +209,12 @@
  "seeded": true,
  "log": [
   {
+   "at": "2026-12-17T01:08-06:00",
+   "title": "Lineup check",
+   "body": "Donovan Mitchell doesn't play today but is in your lineup. Ja Morant is on your bench and plays today. (10 starters aren't playing, 1 bench players are.)",
+   "prio": 4
+  },
+  {
    "at": "2026-12-16T18:53-06:00",
    "title": "Payton Pritchard: OUT",
    "body": "Payton Pritchard is OUT.\nPritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
@@ -561,15 +567,9 @@
    "title": "\ud83d\udea8 Norman Powell: OUT",
    "body": "Norman Powell is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Nic Claxton (CHI, 30 avg) does.\nPowell is questionable for Sunday's game against the Nuggets due to a right hamstring strain.",
    "prio": 5
-  },
-  {
-   "at": "2026-11-22T01:23-06:00",
-   "title": "Lineup check",
-   "body": "Donovan Mitchell doesn't play today but is in your lineup. Bam Adebayo is on your bench and plays today. (3 starters aren't playing, 3 bench players are.)",
-   "prio": 4
   }
  ],
- "at": "2026-12-16T20:57-06:00",
+ "at": "2026-12-17T01:08-06:00",
  "on": false,
- "lineup_day": "2026-12-16"
+ "lineup_day": "2026-12-17"
 }

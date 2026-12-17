@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-17",
+  "status": "error",
+  "moved": [
+   "Ja Morant: BE to UTIL, plays today (33.6 proj)",
+   "John Collins: UTIL to BE, slot needed for a player with a game"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 17, 1:08 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-16",
   "status": "ok",
   "moved": [],
@@ -351,14 +363,5 @@
   "at": "Dec 9, 1:58 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-08",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 8, 12:54 PM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
