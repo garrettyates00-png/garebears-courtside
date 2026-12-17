@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-17",
+  "status": "saved",
+  "moved": [
+   "Ja Morant: BE to UTIL, plays today (33.6 proj)",
+   "John Collins: UTIL to BE, slot needed for a player with a game"
+  ],
+  "at": "Dec 17, 4:30 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-17",
   "status": "error",
   "moved": [
    "Ja Morant: BE to UTIL, plays today (33.6 proj)",
@@ -357,14 +368,5 @@
   "at": "Dec 10, 1:06 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-09",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 9, 11:20 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
