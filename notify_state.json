@@ -38,12 +38,12 @@
   2490149,
   2528210,
   2530530,
-  2583632,
   2991070,
   2991350,
   3032979,
   3064482,
   3133628,
+  3135045,
   4066262,
   4277811,
   4278129,
@@ -204,7 +204,8 @@
   "r|2026-12-14|7|ADD:Brayden Burries",
   "r|2026-12-15|1|ADD:Brice Sensabaugh|DROP:Danny Wolf",
   "r|2026-12-15|1|ADD:De'Anthony Melton",
-  "r|2026-12-15|8|ADD:Tobias Harris|DROP:Jordan Poole"
+  "r|2026-12-15|8|ADD:Tobias Harris|DROP:Jordan Poole",
+  "r|2026-12-17|10|ADD:Aaron Nesmith"
  ],
  "seeded": true,
  "log": [
@@ -569,7 +570,7 @@
    "prio": 5
   }
  ],
- "at": "2026-12-17T08:35-06:00",
+ "at": "2026-12-17T13:17-06:00",
  "on": false,
  "lineup_day": "2026-12-17"
 }
