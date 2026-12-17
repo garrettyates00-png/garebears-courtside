@@ -30,7 +30,8 @@
   "9|4591725|3062679": "2026-12-14",
   "9|4600663|3059319": "2026-12-14",
   "9|4437244|4066354": "2026-12-15",
-  "9|6440|5041955": "2026-12-15"
+  "9|6440|5041955": "2026-12-15",
+  "9|4591725|3147657": "2026-12-17"
  },
  "fa_ids": [
   6478,
@@ -58,6 +59,7 @@
   4591725,
   4592691,
   4593125,
+  4594327,
   4600663,
   4601023,
   4683634,
@@ -67,11 +69,10 @@
   4684793,
   4711272,
   4845374,
-  4873153,
-  4896372,
   5061589,
   5101761,
   5107173,
+  5149077,
   5254165
  ],
  "tx": [
@@ -205,10 +206,17 @@
   "r|2026-12-15|1|ADD:Brice Sensabaugh|DROP:Danny Wolf",
   "r|2026-12-15|1|ADD:De'Anthony Melton",
   "r|2026-12-15|8|ADD:Tobias Harris|DROP:Jordan Poole",
-  "r|2026-12-17|10|ADD:Aaron Nesmith"
+  "r|2026-12-17|10|ADD:Aaron Nesmith",
+  "r|2026-12-17|4|ADD:Morez Johnson Jr.|DROP:Keegan Murray"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-17T17:01-06:00",
+   "title": "\ud83d\udcc8 Pickup: +36 this week",
+   "body": "Add Ryan Rollins (MIL, 2 games from Fri), drop Mikal Bridges. About +36 points this week, about 12 less after that.",
+   "prio": 4
+  },
   {
    "at": "2026-12-17T01:08-06:00",
    "title": "Lineup check",
@@ -562,15 +570,9 @@
    "title": "Jaylen Brown: day-to-day",
    "body": "Jaylen Brown is day-to-day.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-22T09:37-06:00",
-   "title": "\ud83d\udea8 Norman Powell: OUT",
-   "body": "Norman Powell is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Nic Claxton (CHI, 30 avg) does.\nPowell is questionable for Sunday's game against the Nuggets due to a right hamstring strain.",
-   "prio": 5
   }
  ],
- "at": "2026-12-17T13:17-06:00",
+ "at": "2026-12-17T17:01-06:00",
  "on": false,
  "lineup_day": "2026-12-17"
 }
