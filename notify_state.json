@@ -3,7 +3,7 @@
   "4594268": "OUT",
   "3908809": "",
   "4066261": "",
-  "3917376": "OUT",
+  "3917376": "",
   "4066328": "",
   "3064514": "",
   "4279888": "",
@@ -211,6 +211,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-17T20:08-06:00",
+   "title": "Jaylen Brown: back to full health",
+   "body": "Jaylen Brown is back to full health.\nBrown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
+   "prio": 3
+  },
   {
    "at": "2026-12-17T17:01-06:00",
    "title": "\ud83d\udcc8 Pickup: +36 this week",
@@ -564,15 +570,9 @@
    "title": "\ud83d\udcc8 Pickup: +30 this week",
    "body": "Add Nikola Vucevic (ORL, 1 games from today), drop John Collins. About +30 points this week, about 22 less after that.",
    "prio": 4
-  },
-  {
-   "at": "2026-11-22T09:37-06:00",
-   "title": "Jaylen Brown: day-to-day",
-   "body": "Jaylen Brown is day-to-day.",
-   "prio": 3
   }
  ],
- "at": "2026-12-17T17:01-06:00",
+ "at": "2026-12-17T20:08-06:00",
  "on": false,
  "lineup_day": "2026-12-17"
 }
