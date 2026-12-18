@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-18",
+  "status": "error",
+  "moved": [
+   "Jaylen Brown: UTIL to BE, slot needed for a player with a game",
+   "Ja Morant: UTIL to BE, slot needed for a player with a game",
+   "Andrew Wiggins: BE to UTIL, plays today (24.0 proj)",
+   "Ivica Zubac: UTIL to BE, slot needed for a player with a game",
+   "Mikal Bridges: BE to UTIL, plays today (28.1 proj)",
+   "John Collins: BE to UTIL, plays today (27.6 proj)"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 18, 1:11 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-17",
   "status": "saved",
   "moved": [
@@ -349,18 +365,5 @@
   "at": "Dec 10, 12:53 PM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-12-10",
-  "status": "saved",
-  "moved": [
-   "Payton Pritchard: SG to BE, slot needed for a player with a game",
-   "Andrew Wiggins: UTIL to BE, lower projection than today's starters",
-   "Mikal Bridges: BE to SG, plays today (27.3 proj)",
-   "Josh Hart: BE to UTIL, plays today (30.1 proj)"
-  ],
-  "at": "Dec 10, 2:13 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
