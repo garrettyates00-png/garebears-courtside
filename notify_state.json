@@ -10,8 +10,8 @@
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
-  "5160992": "DAY_TO_DAY",
-  "4066354": "OUT",
+  "5160992": "",
+  "4066354": "",
   "3059319": "OUT",
   "4017837": "",
   "3147657": "",
@@ -213,6 +213,24 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-18T17:51-06:00",
+   "title": "Alex Sarr: back to full health",
+   "body": "Alex Sarr is back to full health.\nSarr (illness) is available for Friday's game versus the Knicks.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-18T17:51-06:00",
+   "title": "Payton Pritchard: back to full health",
+   "body": "Payton Pritchard is back to full health.\nPritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-18T17:51-06:00",
+   "title": "Lineup check",
+   "body": "Andrew Wiggins is out but is in your lineup. Payton Pritchard is on your bench and plays today.",
+   "prio": 4
+  },
   {
    "at": "2026-12-18T14:28-06:00",
    "title": "\ud83d\udea8 Alex Sarr: day-to-day",
@@ -554,27 +572,9 @@
    "title": "Josh Hart: day-to-day",
    "body": "Josh Hart is day-to-day.\nHart (shoulder) is listed as questionable for Wednesday's game against Cleveland.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-24T12:50-06:00",
-   "title": "\ud83c\udd93 Just dropped: Keegan Murray",
-   "body": "Keegan Murray (SAC, 29.3 avg) is now available, on waivers until Thu 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-24T00:55-06:00",
-   "title": "Lineup check",
-   "body": "Donovan Mitchell doesn't play today but is in your lineup. John Collins is on your bench and plays today. (8 starters aren't playing, 1 bench players are.)",
-   "prio": 4
-  },
-  {
-   "at": "2026-11-24T00:55-06:00",
-   "title": "\ud83c\udd93 Just dropped: Collin Sexton",
-   "body": "Collin Sexton (LAL, 28.8 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
   }
  ],
- "at": "2026-12-18T14:28-06:00",
+ "at": "2026-12-18T17:51-06:00",
  "on": false,
- "lineup_day": "2026-12-17"
+ "lineup_day": "2026-12-18"
 }
