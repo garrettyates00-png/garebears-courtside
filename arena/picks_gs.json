@@ -313,5 +313,17 @@
   "result": "W",
   "profit": 90.91,
   "final": "116-106"
+ },
+ {
+  "id": "401910139",
+  "date": "2026-12-19T00:00Z",
+  "opp": "TOR",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": -1.5,
+  "edge": 1.5,
+  "price": -110,
+  "made": "2026-12-18T12:55:57.381980+00:00"
  }
 ]

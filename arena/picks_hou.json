@@ -313,5 +313,17 @@
   "result": "W",
   "profit": 90.91,
   "final": "127-113"
+ },
+ {
+  "id": "401910140",
+  "date": "2026-12-19T01:00Z",
+  "opp": "MEM",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": 4.5,
+  "edge": 5.9,
+  "price": -110,
+  "made": "2026-12-18T12:55:57.381980+00:00"
  }
 ]
