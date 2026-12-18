@@ -207,7 +207,8 @@
   "r|2026-12-15|1|ADD:De'Anthony Melton",
   "r|2026-12-15|8|ADD:Tobias Harris|DROP:Jordan Poole",
   "r|2026-12-17|10|ADD:Aaron Nesmith",
-  "r|2026-12-17|4|ADD:Morez Johnson Jr.|DROP:Keegan Murray"
+  "r|2026-12-17|4|ADD:Morez Johnson Jr.|DROP:Keegan Murray",
+  "r|2026-12-18|7|ADD:Tari Eason|DROP:Dominick Barlow"
  ],
  "seeded": true,
  "log": [
@@ -572,7 +573,7 @@
    "prio": 4
   }
  ],
- "at": "2026-12-18T02:42-06:00",
+ "at": "2026-12-18T09:42-06:00",
  "on": false,
  "lineup_day": "2026-12-17"
 }
