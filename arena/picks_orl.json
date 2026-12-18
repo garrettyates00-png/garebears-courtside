@@ -328,5 +328,17 @@
   "result": "L",
   "profit": -100,
   "final": "112-130"
+ },
+ {
+  "id": "401910137",
+  "date": "2026-12-19T00:30Z",
+  "opp": "BKN",
+  "home": false,
+  "kind": "total",
+  "side": "under",
+  "line": 214.5,
+  "edge": 1.1,
+  "price": -110,
+  "made": "2026-12-18T22:07:16.644891+00:00"
  }
 ]
