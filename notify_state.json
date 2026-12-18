@@ -10,9 +10,9 @@
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
-  "5160992": "",
+  "5160992": "DAY_TO_DAY",
   "4066354": "OUT",
-  "3059319": "",
+  "3059319": "OUT",
   "4017837": "",
   "3147657": "",
   "3908845": "",
@@ -31,7 +31,8 @@
   "9|4600663|3059319": "2026-12-14",
   "9|4437244|4066354": "2026-12-15",
   "9|6440|5041955": "2026-12-15",
-  "9|4591725|3147657": "2026-12-17"
+  "9|4591725|3147657": "2026-12-17",
+  "9|4600663|3147657": "2026-12-18"
  },
  "fa_ids": [
   6478,
@@ -212,6 +213,24 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-18T14:28-06:00",
+   "title": "\ud83d\udea8 Alex Sarr: day-to-day",
+   "body": "Alex Sarr is day-to-day. He's in your lineup today.\nSarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-18T14:28-06:00",
+   "title": "\ud83d\udea8 Andrew Wiggins: OUT",
+   "body": "Andrew Wiggins is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Zach Edey (MEM, 33 avg) does.\nWiggins (personal) is out for Friday's game against the Clippers.",
+   "prio": 5
+  },
+  {
+   "at": "2026-12-18T14:28-06:00",
+   "title": "\ud83d\udcc8 Pickup: +38 this week",
+   "body": "Add Zach Edey (MEM, 2 games from today), drop Mikal Bridges. About +38 points this week.",
+   "prio": 4
+  },
   {
    "at": "2026-12-17T20:08-06:00",
    "title": "Jaylen Brown: back to full health",
@@ -553,27 +572,9 @@
    "title": "\ud83c\udd93 Just dropped: Collin Sexton",
    "body": "Collin Sexton (LAL, 28.8 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 3
-  },
-  {
-   "at": "2026-11-23T21:34-06:00",
-   "title": "Jaylen Brown: back to full health",
-   "body": "Jaylen Brown is back to full health.\nJaylen Brown slams it home with authority for Philly",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-23T21:34-06:00",
-   "title": "\ud83d\udcc8 Pickup: +31 this week",
-   "body": "Add Nikola Vucevic (ORL, 3 games from Tue), drop Darryn Peterson. About +31 points this week.",
-   "prio": 4
-  },
-  {
-   "at": "2026-11-22T15:42-06:00",
-   "title": "\ud83d\udcc8 Pickup: +30 this week",
-   "body": "Add Nikola Vucevic (ORL, 1 games from today), drop John Collins. About +30 points this week, about 22 less after that.",
-   "prio": 4
   }
  ],
- "at": "2026-12-18T09:42-06:00",
+ "at": "2026-12-18T14:28-06:00",
  "on": false,
  "lineup_day": "2026-12-17"
 }
