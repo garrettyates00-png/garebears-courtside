@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-18",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 18, 11:54 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-18",
   "status": "saved",
   "moved": [
    "Jaylen Brown: UTIL to BE, slot needed for a player with a game",
@@ -359,17 +368,5 @@
   "at": "Dec 11, 1:45 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-10",
-  "status": "error",
-  "moved": [
-   "Norman Powell: IR to SG",
-   "Mikal Bridges: SG to BE"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Too many players on roster (maximum 15).\"],\"details\":[{\"message\":\"Too many players on roster (maximum 15).\",\"shortMessage\":\"Too many players on roster (maximum 15).\",\"resolution\":\"You must drop at least 1 player to clear your roster for the incoming player.\",\"type\":\"TRAN_ROSTER_LIMIT_E",
-  "at": "Dec 10, 5:34 PM CT",
-  "src": "button",
-  "pass": ""
  }
 ]
