@@ -58,7 +58,6 @@
   4432810,
   4437244,
   4591725,
-  4592691,
   4593125,
   4594327,
   4600663,
@@ -70,6 +69,7 @@
   4684793,
   4711272,
   4845374,
+  4900671,
   5061589,
   5101761,
   5107173,
@@ -210,6 +210,7 @@
   "r|2026-12-17|10|ADD:Aaron Nesmith",
   "r|2026-12-17|4|ADD:Morez Johnson Jr.|DROP:Keegan Murray",
   "r|2026-12-18|7|ADD:Tari Eason|DROP:Dominick Barlow",
+  "r|2026-12-19|5|ADD:Jake LaRavia",
   "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez"
  ],
  "seeded": true,
@@ -575,7 +576,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-19T09:50-06:00",
+ "at": "2026-12-19T13:45-06:00",
  "on": false,
  "lineup_day": "2026-12-18"
 }
