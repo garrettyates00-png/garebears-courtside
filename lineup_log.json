@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-19",
+  "status": "saved",
+  "moved": [
+   "Ja Morant: BE to UTIL, plays today (34.4 proj)",
+   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
+  ],
+  "at": "Dec 19, 3:37 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-19",
   "status": "error",
   "moved": [
    "Ja Morant: BE to UTIL, plays today (34.4 proj)",
@@ -362,14 +373,5 @@
   "at": "Dec 12, 1:48 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-11",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 11, 11:08 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
