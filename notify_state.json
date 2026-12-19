@@ -7,7 +7,7 @@
   "4066328": "",
   "3064514": "",
   "4279888": "",
-  "2595516": "",
+  "2595516": "DAY_TO_DAY",
   "4684742": "",
   "5041955": "OUT",
   "5160992": "",
@@ -56,6 +56,7 @@
   4431785,
   4432241,
   4432810,
+  4432848,
   4437244,
   4591725,
   4593125,
@@ -73,7 +74,6 @@
   5061589,
   5101761,
   5107173,
-  5149077,
   5254165
  ],
  "tx": [
@@ -210,11 +210,18 @@
   "r|2026-12-17|10|ADD:Aaron Nesmith",
   "r|2026-12-17|4|ADD:Morez Johnson Jr.|DROP:Keegan Murray",
   "r|2026-12-18|7|ADD:Tari Eason|DROP:Dominick Barlow",
+  "r|2026-12-19|10|ADD:Kingston Flemings|DROP:Jaime Jaquez Jr.",
   "r|2026-12-19|5|ADD:Jake LaRavia",
   "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-19T16:57-06:00",
+   "title": "\ud83d\udea8 Norman Powell: day-to-day",
+   "body": "Norman Powell is day-to-day. He's in your lineup today.\nPowell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
+   "prio": 4
+  },
   {
    "at": "2026-12-19T04:39-06:00",
    "title": "Andrew Wiggins: day-to-day",
@@ -568,15 +575,9 @@
    "title": "Josh Hart: back to full health",
    "body": "Josh Hart is back to full health.\nHart compiled 15 points (6-14 FG, 1-5 3Pt, 2-3 FT), seven rebounds, 11 assists, three steals and one block in 36 minutes during Wednesday's 121-102 win over Cleveland.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-25T06:40-06:00",
-   "title": "\ud83c\udd93 Just dropped: Derik Queen",
-   "body": "Derik Queen (NO, 30.5 avg) is now available, on waivers until Fri 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
   }
  ],
- "at": "2026-12-19T13:45-06:00",
+ "at": "2026-12-19T16:57-06:00",
  "on": false,
  "lineup_day": "2026-12-18"
 }
