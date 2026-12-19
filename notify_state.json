@@ -12,7 +12,7 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "3059319": "OUT",
+  "3059319": "DAY_TO_DAY",
   "4017837": "",
   "3147657": "",
   "3908845": "",
@@ -213,6 +213,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-19T04:39-06:00",
+   "title": "Andrew Wiggins: day-to-day",
+   "body": "Andrew Wiggins is day-to-day.\nWiggins (personal) is out for Friday's game against the Clippers.",
+   "prio": 3
+  },
   {
    "at": "2026-12-18T17:51-06:00",
    "title": "Alex Sarr: back to full health",
@@ -566,15 +572,9 @@
    "title": "\ud83c\udd93 Just dropped: Derik Queen",
    "body": "Derik Queen (NO, 30.5 avg) is now available, on waivers until Fri 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 3
-  },
-  {
-   "at": "2026-11-24T20:59-06:00",
-   "title": "Josh Hart: day-to-day",
-   "body": "Josh Hart is day-to-day.\nHart (shoulder) is listed as questionable for Wednesday's game against Cleveland.",
-   "prio": 3
   }
  ],
- "at": "2026-12-18T22:57-06:00",
+ "at": "2026-12-19T04:39-06:00",
  "on": false,
  "lineup_day": "2026-12-18"
 }
