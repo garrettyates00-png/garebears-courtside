@@ -35,6 +35,7 @@
   "9|4600663|3147657": "2026-12-18"
  },
  "fa_ids": [
+  3448,
   6478,
   6589,
   2490149,
@@ -45,7 +46,6 @@
   3032979,
   3064482,
   3133628,
-  3135045,
   4066262,
   4277811,
   4351852,
@@ -209,7 +209,8 @@
   "r|2026-12-15|8|ADD:Tobias Harris|DROP:Jordan Poole",
   "r|2026-12-17|10|ADD:Aaron Nesmith",
   "r|2026-12-17|4|ADD:Morez Johnson Jr.|DROP:Keegan Murray",
-  "r|2026-12-18|7|ADD:Tari Eason|DROP:Dominick Barlow"
+  "r|2026-12-18|7|ADD:Tari Eason|DROP:Dominick Barlow",
+  "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez"
  ],
  "seeded": true,
  "log": [
@@ -574,7 +575,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-19T04:39-06:00",
+ "at": "2026-12-19T09:50-06:00",
  "on": false,
  "lineup_day": "2026-12-18"
 }
