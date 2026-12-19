@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-19",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 19, 11:17 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-19",
   "status": "saved",
   "moved": [
    "Ja Morant: BE to UTIL, plays today (34.4 proj)",
@@ -359,18 +368,6 @@
    "Ivica Zubac: UTIL to BE, slot needed for a player with a game"
   ],
   "at": "Dec 12, 2:22 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-12-12",
-  "status": "error",
-  "moved": [
-   "Andrew Wiggins: BE to UTIL, plays today (24.9 proj)",
-   "Ivica Zubac: UTIL to BE, slot needed for a player with a game"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Dec 12, 1:48 AM CT",
   "src": "schedule",
   "pass": "early"
  }
