@@ -12,7 +12,7 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "3059319": "DAY_TO_DAY",
+  "3059319": "",
   "4017837": "",
   "3147657": "",
   "3908845": "",
@@ -46,13 +46,13 @@
   3032979,
   3064482,
   3133628,
+  3135045,
   4066262,
   4277811,
   4278585,
   4351852,
   4395723,
   4397014,
-  4431679,
   4431736,
   4431785,
   4432241,
@@ -213,10 +213,17 @@
   "r|2026-12-19|10|ADD:Kingston Flemings|DROP:Jaime Jaquez Jr.",
   "r|2026-12-19|5|ADD:Jake LaRavia",
   "r|2026-12-19|5|ADD:Ryan Rollins|DROP:Collin Gillespie",
-  "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez"
+  "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez",
+  "r|2026-12-20|7|ADD:Precious Achiuwa|DROP:Grayson Allen"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-20T12:46-06:00",
+   "title": "Andrew Wiggins: back to full health",
+   "body": "Andrew Wiggins is back to full health.\nWiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
+   "prio": 3
+  },
   {
    "at": "2026-12-20T01:56-06:00",
    "title": "Lineup check",
@@ -570,15 +577,9 @@
    "title": "Jaylen Brown: OUT",
    "body": "Jaylen Brown is OUT.\nBrown (hamstring) is out for Friday's game against the Pacers.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-26T17:15-06:00",
-   "title": "Andrew Wiggins: day-to-day",
-   "body": "Andrew Wiggins is day-to-day.\nWiggins is probable for Friday's game against the Knicks due to a right ankle sprain.",
-   "prio": 3
   }
  ],
- "at": "2026-12-20T08:22-06:00",
+ "at": "2026-12-20T12:46-06:00",
  "on": false,
  "lineup_day": "2026-12-20"
 }
