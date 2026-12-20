@@ -358,5 +358,17 @@
   "result": "L",
   "profit": -100,
   "final": "109-121"
+ },
+ {
+  "id": "401910154",
+  "date": "2026-12-21T00:00Z",
+  "opp": "ATL",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": 1.5,
+  "edge": 4.0,
+  "price": -110,
+  "made": "2026-12-20T20:08:27.767732+00:00"
  }
 ]
