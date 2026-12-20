@@ -218,6 +218,12 @@
  "seeded": true,
  "log": [
   {
+   "at": "2026-12-20T01:56-06:00",
+   "title": "Lineup check",
+   "body": "Ja Morant doesn't play today but is in your lineup. Ivica Zubac is on your bench and plays today. (4 starters aren't playing, 3 bench players are.)",
+   "prio": 4
+  },
+  {
    "at": "2026-12-19T18:59-06:00",
    "title": "Norman Powell: back to full health",
    "body": "Norman Powell is back to full health.\nPowell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
@@ -570,15 +576,9 @@
    "title": "Andrew Wiggins: day-to-day",
    "body": "Andrew Wiggins is day-to-day.\nWiggins is probable for Friday's game against the Knicks due to a right ankle sprain.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-25T22:20-06:00",
-   "title": "\ud83d\udea8 Jaylen Brown: day-to-day",
-   "body": "Jaylen Brown is day-to-day. He's in your lineup today.\nBrown (hamstring) will receive imaging, and the Sixers will provide an update Thursday, Ky Carlin of USA Today reports.",
-   "prio": 4
   }
  ],
- "at": "2026-12-19T19:49-06:00",
+ "at": "2026-12-20T01:56-06:00",
  "on": false,
- "lineup_day": "2026-12-18"
+ "lineup_day": "2026-12-20"
 }
