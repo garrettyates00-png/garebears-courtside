@@ -214,7 +214,8 @@
   "r|2026-12-19|5|ADD:Jake LaRavia",
   "r|2026-12-19|5|ADD:Ryan Rollins|DROP:Collin Gillespie",
   "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez",
-  "r|2026-12-20|7|ADD:Precious Achiuwa|DROP:Grayson Allen"
+  "r|2026-12-20|7|ADD:Precious Achiuwa|DROP:Grayson Allen",
+  "r|2026-12-20|8|ADD:De'Andre Hunter"
  ],
  "seeded": true,
  "log": [
@@ -579,7 +580,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-20T12:46-06:00",
+ "at": "2026-12-20T16:16-06:00",
  "on": false,
  "lineup_day": "2026-12-20"
 }
