@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-20",
+  "status": "error",
+  "moved": [
+   "Ja Morant: UTIL to BE, slot needed for a player with a game",
+   "Payton Pritchard: BE to SG, plays today (28.6 proj)",
+   "Andrew Wiggins: BE to UTIL, plays today (20.4 proj)",
+   "Ivica Zubac: BE to UTIL, plays today (33.4 proj)",
+   "Mikal Bridges: UTIL to BE, slot needed for a player with a game",
+   "Josh Hart: SG to BE, slot needed for a player with a game"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 20, 1:05 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-19",
   "status": "ok",
   "moved": [],
@@ -359,16 +375,5 @@
   "at": "Dec 12, 12:54 PM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-12-12",
-  "status": "saved",
-  "moved": [
-   "Andrew Wiggins: BE to UTIL, plays today (24.9 proj)",
-   "Ivica Zubac: UTIL to BE, slot needed for a player with a game"
-  ],
-  "at": "Dec 12, 2:22 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
