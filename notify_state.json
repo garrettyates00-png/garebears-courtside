@@ -7,7 +7,7 @@
   "4066328": "",
   "3064514": "",
   "4279888": "",
-  "2595516": "DAY_TO_DAY",
+  "2595516": "",
   "4684742": "",
   "5041955": "OUT",
   "5160992": "",
@@ -48,6 +48,7 @@
   3133628,
   4066262,
   4277811,
+  4278585,
   4351852,
   4395723,
   4397014,
@@ -58,7 +59,6 @@
   4432810,
   4432848,
   4437244,
-  4591725,
   4593125,
   4594327,
   4600663,
@@ -212,10 +212,17 @@
   "r|2026-12-18|7|ADD:Tari Eason|DROP:Dominick Barlow",
   "r|2026-12-19|10|ADD:Kingston Flemings|DROP:Jaime Jaquez Jr.",
   "r|2026-12-19|5|ADD:Jake LaRavia",
+  "r|2026-12-19|5|ADD:Ryan Rollins|DROP:Collin Gillespie",
   "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-19T18:59-06:00",
+   "title": "Norman Powell: back to full health",
+   "body": "Norman Powell is back to full health.\nPowell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
+   "prio": 3
+  },
   {
    "at": "2026-12-19T16:57-06:00",
    "title": "\ud83d\udea8 Norman Powell: day-to-day",
@@ -569,15 +576,9 @@
    "title": "\ud83d\udea8 Jaylen Brown: day-to-day",
    "body": "Jaylen Brown is day-to-day. He's in your lineup today.\nBrown (hamstring) will receive imaging, and the Sixers will provide an update Thursday, Ky Carlin of USA Today reports.",
    "prio": 4
-  },
-  {
-   "at": "2026-11-25T22:20-06:00",
-   "title": "Josh Hart: back to full health",
-   "body": "Josh Hart is back to full health.\nHart compiled 15 points (6-14 FG, 1-5 3Pt, 2-3 FT), seven rebounds, 11 assists, three steals and one block in 36 minutes during Wednesday's 121-102 win over Cleveland.",
-   "prio": 3
   }
  ],
- "at": "2026-12-19T16:57-06:00",
+ "at": "2026-12-19T18:59-06:00",
  "on": false,
  "lineup_day": "2026-12-18"
 }
