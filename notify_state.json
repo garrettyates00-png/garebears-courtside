@@ -12,7 +12,7 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "3059319": "OUT",
+  "3059319": "DAY_TO_DAY",
   "4017837": "",
   "3147657": "",
   "3908845": "",
@@ -25,17 +25,8 @@
   "4600663": 33.2,
   "4437244": 32.4
  },
- "stream": {
-  "9|4437244|3147657": "2026-12-14",
-  "9|4591725|3062679": "2026-12-14",
-  "9|4600663|3059319": "2026-12-14",
-  "9|4437244|4066354": "2026-12-15",
-  "9|6440|5041955": "2026-12-15",
-  "9|4591725|3147657": "2026-12-17",
-  "9|4600663|3147657": "2026-12-18"
- },
+ "stream": {},
  "fa_ids": [
-  3448,
   6478,
   6589,
   2490149,
@@ -49,11 +40,12 @@
   3135045,
   4066262,
   4277811,
+  4278129,
   4278585,
   4351852,
   4395723,
   4397014,
-  4431736,
+  4431679,
   4431785,
   4432241,
   4432810,
@@ -215,10 +207,18 @@
   "r|2026-12-19|5|ADD:Ryan Rollins|DROP:Collin Gillespie",
   "r|2026-12-19|7|ADD:Grayson Allen|DROP:Brook Lopez",
   "r|2026-12-20|7|ADD:Precious Achiuwa|DROP:Grayson Allen",
-  "r|2026-12-20|8|ADD:De'Andre Hunter"
+  "r|2026-12-20|8|ADD:De'Andre Hunter",
+  "r|2026-12-21|10|ADD:Toumani Camara",
+  "r|2026-12-21|7|ADD:Brook Lopez|DROP:Precious Achiuwa"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-21T11:50-06:00",
+   "title": "\ud83d\udea8 Andrew Wiggins: day-to-day",
+   "body": "Andrew Wiggins is day-to-day. He's in your lineup today.\nWiggins (back) has been ruled out for Sunday's game against the Kings.",
+   "prio": 4
+  },
   {
    "at": "2026-12-20T19:31-06:00",
    "title": "\ud83d\udea8 Andrew Wiggins: OUT",
@@ -572,15 +572,9 @@
    "title": "Lineup check",
    "body": "Donovan Mitchell doesn't play today but is in your lineup. Alex Sarr is on your bench and plays today. (9 starters aren't playing, 1 bench players are.)",
    "prio": 4
-  },
-  {
-   "at": "2026-11-27T17:42-06:00",
-   "title": "Andrew Wiggins: back to full health",
-   "body": "Andrew Wiggins is back to full health.\nWiggins (ankle) is available for Friday's game against the Knicks.",
-   "prio": 3
   }
  ],
- "at": "2026-12-21T01:49-06:00",
+ "at": "2026-12-21T11:50-06:00",
  "on": false,
  "lineup_day": "2026-12-20"
 }
