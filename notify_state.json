@@ -12,7 +12,7 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "3059319": "",
+  "3059319": "OUT",
   "4017837": "",
   "3147657": "",
   "3908845": "",
@@ -219,6 +219,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-20T19:31-06:00",
+   "title": "\ud83d\udea8 Andrew Wiggins: OUT",
+   "body": "Andrew Wiggins is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Zach Edey (MEM, 33 avg) does.\nWiggins (personal) is available for Sunday's game against the Kings.",
+   "prio": 5
+  },
   {
    "at": "2026-12-20T12:46-06:00",
    "title": "Andrew Wiggins: back to full health",
@@ -572,15 +578,9 @@
    "title": "Andrew Wiggins: back to full health",
    "body": "Andrew Wiggins is back to full health.\nWiggins (ankle) is available for Friday's game against the Knicks.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-26T17:15-06:00",
-   "title": "Jaylen Brown: OUT",
-   "body": "Jaylen Brown is OUT.\nBrown (hamstring) is out for Friday's game against the Pacers.",
-   "prio": 3
   }
  ],
- "at": "2026-12-20T16:16-06:00",
+ "at": "2026-12-20T19:31-06:00",
  "on": false,
  "lineup_day": "2026-12-20"
 }
