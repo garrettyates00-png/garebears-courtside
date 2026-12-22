@@ -1,5 +1,18 @@
 [
  {
+  "req": "r-mxy1ifz9",
+  "add": null,
+  "drop": 3059319,
+  "ir": null,
+  "names": {
+   "drop": "Andrew Wiggins"
+  },
+  "status": "error",
+  "kind": "FREEAGENT",
+  "error": "ESPN said 409: {\"messages\":[\"TransactionType FREEAGENT may only contain one item for MoveType: ADD.\"],\"details\":[{\"message\":\"TransactionType FREEAGENT may only contain one item for MoveType: ADD.\",\"shortMessage\":\"TransactionType FREEAGENT may only contain one item for MoveType: ADD.\",\"resolution\":null,\"type\":\"TRAN",
+  "at": "Dec 21, 7:43 PM CT"
+ },
+ {
   "req": "r-mwmwi07j",
   "add": 3062679,
   "drop": 4591725,
