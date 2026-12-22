@@ -6,7 +6,7 @@
   "3917376": "",
   "4066328": "",
   "3064514": "",
-  "4279888": "OUT",
+  "4279888": "DAY_TO_DAY",
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
@@ -14,7 +14,7 @@
   "4066354": "",
   "4017837": "",
   "3147657": "",
-  "3908845": "",
+  "3908845": "DAY_TO_DAY",
   "3062679": "",
   "4437244": ""
  },
@@ -32,7 +32,8 @@
  },
  "stream": {
   "10|3059319|3908845": "2026-12-21",
-  "10|3059319|4437244": "2026-12-22"
+  "10|3059319|4437244": "2026-12-22",
+  "10|4431785|4437244": "2026-12-22"
  },
  "fa_ids": [
   6478,
@@ -226,6 +227,24 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-22T14:47-06:00",
+   "title": "Ja Morant: day-to-day",
+   "body": "Ja Morant is day-to-day.\nMorant (nose) won't return to Monday's game versus the Nets.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-22T14:47-06:00",
+   "title": "\ud83d\udea8 John Collins: day-to-day",
+   "body": "John Collins is day-to-day. He's in your lineup today.\nCollins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-22T14:47-06:00",
+   "title": "\ud83d\udcc8 Pickup: +8 this week",
+   "body": "Add Scotty Pippen Jr. (MEM, 3 games from today), drop Jalen Green. About +8 points this week.",
+   "prio": 4
+  },
   {
    "at": "2026-12-22T08:55-06:00",
    "title": "\u2b06\ufe0f Upgrade: Andrew Wiggins",
@@ -567,27 +586,9 @@
    "title": "Jarrett Allen: day-to-day",
    "body": "Jarrett Allen is day-to-day.\nAllen (oblique) is listed as questionable for Sunday's game versus Orlando.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-05T18:55-06:00",
-   "title": "\ud83d\udcc8 Pickup: +32 this week",
-   "body": "Add Ryan Rollins (MIL, 1 games from Sun), drop Payton Pritchard. About +32 points this week.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-05T18:55-06:00",
-   "title": "\ud83d\udcc8 Pickup: +30 this week",
-   "body": "Add Nikola Vucevic (ORL, 1 games from Sun), drop John Collins. About +30 points this week, about 22 less after that.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-04T04:13-06:00",
-   "title": "\u2b06\ufe0f Upgrade: Jalen Green",
-   "body": "Jalen Green (NO, 32.4 avg) is a on waivers, clears Sun 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 4
   }
  ],
- "at": "2026-12-22T08:55-06:00",
+ "at": "2026-12-22T14:47-06:00",
  "on": false,
  "lineup_day": "2026-12-22"
 }
