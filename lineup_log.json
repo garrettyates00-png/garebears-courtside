@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-22",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 22, 11:41 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-22",
   "status": "saved",
   "moved": [
    "Ja Morant: UTIL to BE, out",
@@ -374,20 +383,6 @@
    "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
   ],
   "at": "Dec 15, 4:20 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-12-15",
-  "status": "error",
-  "moved": [
-   "Jarrett Allen: BE to UTIL, plays today (35.6 proj)",
-   "Ja Morant: BE to PG, plays today (33.7 proj)",
-   "Darryn Peterson: PG to BE, slot needed for a player with a game",
-   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Dec 15, 1:57 AM CT",
   "src": "schedule",
   "pass": "early"
  }
