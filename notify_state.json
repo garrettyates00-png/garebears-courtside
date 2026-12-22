@@ -218,6 +218,12 @@
  "seeded": true,
  "log": [
   {
+   "at": "2026-12-22T00:59-06:00",
+   "title": "Lineup check",
+   "body": "Donovan Mitchell doesn't play today but is in your lineup. Alex Sarr is on your bench and plays today. (11 starters aren't playing, 3 bench players are.)",
+   "prio": 4
+  },
+  {
    "at": "2026-12-21T22:37-06:00",
    "title": "\ud83d\udea8 Ja Morant: OUT",
    "body": "Ja Morant is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Scotty Pippen Jr. (MEM, 31 avg) does.\nMorant (nose) won't return to Monday's game versus the Nets.",
@@ -570,15 +576,9 @@
    "title": "Jaylen Brown: OUT",
    "body": "Jaylen Brown is OUT.\nBrown (hamstring) won't play Tuesday against Memphis.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-30T07:23-06:00",
-   "title": "Josh Hart: day-to-day",
-   "body": "Josh Hart is day-to-day.\nHart (calf) won't play in Sunday's game against the Hawks.",
-   "prio": 3
   }
  ],
- "at": "2026-12-21T22:37-06:00",
+ "at": "2026-12-22T00:59-06:00",
  "on": false,
- "lineup_day": "2026-12-20"
+ "lineup_day": "2026-12-22"
 }
