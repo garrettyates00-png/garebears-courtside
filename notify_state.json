@@ -6,7 +6,7 @@
   "3917376": "",
   "4066328": "",
   "3064514": "",
-  "4279888": "",
+  "4279888": "OUT",
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
@@ -25,7 +25,9 @@
   "4600663": 33.2,
   "4437244": 32.4
  },
- "stream": {},
+ "stream": {
+  "10|3059319|3908845": "2026-12-21"
+ },
  "fa_ids": [
   6478,
   6589,
@@ -35,6 +37,7 @@
   2991070,
   2991350,
   3032979,
+  3059319,
   3064482,
   3133628,
   3135045,
@@ -51,7 +54,6 @@
   4432241,
   4432810,
   4432848,
-  4437244,
   4593125,
   4594327,
   4601023,
@@ -209,11 +211,36 @@
   "r|2026-12-20|7|ADD:Precious Achiuwa|DROP:Grayson Allen",
   "r|2026-12-20|8|ADD:De'Andre Hunter",
   "r|2026-12-21|10|ADD:Toumani Camara",
+  "r|2026-12-21|3|ADD:Jalen Green|DROP:Andrew Wiggins",
   "r|2026-12-21|7|ADD:Brook Lopez|DROP:Precious Achiuwa",
   "r|2026-12-21|9|ADD:Zach Edey"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-21T22:37-06:00",
+   "title": "\ud83d\udea8 Ja Morant: OUT",
+   "body": "Ja Morant is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Scotty Pippen Jr. (MEM, 31 avg) does.\nMorant (nose) won't return to Monday's game versus the Nets.",
+   "prio": 5
+  },
+  {
+   "at": "2026-12-21T22:37-06:00",
+   "title": "\ud83d\udcc8 Pickup: +11 this week",
+   "body": "Add Andrew Wiggins (MIA, 3 games from Wed), drop John Collins. About +11 points this week.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-21T22:37-06:00",
+   "title": "\ud83c\udd93 Just dropped: Andrew Wiggins",
+   "body": "Andrew Wiggins (MIA, 32.0 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Ausar Thompson (30.8).",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-21T22:37-06:00",
+   "title": "\u2705 Your move went through",
+   "body": "Added Jalen Green \u00b7 Dropped Andrew Wiggins",
+   "prio": 3
+  },
   {
    "at": "2026-12-21T18:24-06:00",
    "title": "Andrew Wiggins: back to full health",
@@ -549,33 +576,9 @@
    "title": "Josh Hart: day-to-day",
    "body": "Josh Hart is day-to-day.\nHart (calf) won't play in Sunday's game against the Hawks.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-29T17:14-06:00",
-   "title": "Ja Morant: back to full health",
-   "body": "Ja Morant is back to full health.\nMorant will start Sunday's game against the Pelicans.",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-29T17:14-06:00",
-   "title": "\ud83d\udea8 Josh Hart: OUT",
-   "body": "Josh Hart is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Nikola Vucevic (ORL, 30 avg) does.\nHart (calf) is questionable for Sunday's game against the Hawks.",
-   "prio": 5
-  },
-  {
-   "at": "2026-11-29T06:29-06:00",
-   "title": "Jaylen Brown: day-to-day",
-   "body": "Jaylen Brown is day-to-day.",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-28T21:14-06:00",
-   "title": "Josh Hart: day-to-day",
-   "body": "Josh Hart is day-to-day.\nHart (calf) is questionable for Sunday's game against the Hawks.",
-   "prio": 3
   }
  ],
- "at": "2026-12-21T19:43-06:00",
+ "at": "2026-12-21T22:37-06:00",
  "on": false,
  "lineup_day": "2026-12-20"
 }
