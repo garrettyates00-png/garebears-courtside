@@ -12,21 +12,27 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "3059319": "",
   "4017837": "",
   "3147657": "",
   "3908845": "",
-  "3062679": ""
+  "3062679": "",
+  "4437244": ""
  },
  "upgrade": {
   "3908845": 31.8,
   "3062679": 33.0,
   "4591725": 31.9,
   "4600663": 33.2,
-  "4437244": 32.4
+  "4437244": 32.4,
+  "3059319": 32.0,
+  "4431785": 30.6,
+  "4351852": 30.3,
+  "6478": 30.2,
+  "4711272": 29.9
  },
  "stream": {
-  "10|3059319|3908845": "2026-12-21"
+  "10|3059319|3908845": "2026-12-21",
+  "10|3059319|4437244": "2026-12-22"
  },
  "fa_ids": [
   6478,
@@ -44,12 +50,11 @@
   3138196,
   4066262,
   4277811,
-  4278129,
+  4278078,
   4278585,
   4351852,
   4395723,
   4397014,
-  4431679,
   4431785,
   4432241,
   4432810,
@@ -68,6 +73,7 @@
   5061589,
   5101761,
   5107173,
+  5149077,
   5254165
  ],
  "tx": [
@@ -213,10 +219,49 @@
   "r|2026-12-21|10|ADD:Toumani Camara",
   "r|2026-12-21|3|ADD:Jalen Green|DROP:Andrew Wiggins",
   "r|2026-12-21|7|ADD:Brook Lopez|DROP:Precious Achiuwa",
-  "r|2026-12-21|9|ADD:Zach Edey"
+  "r|2026-12-21|9|ADD:Zach Edey",
+  "r|2026-12-22|10|ADD:Kevin Huerter|DROP:Kingston Flemings",
+  "r|2026-12-22|5|ADD:Precious Achiuwa|DROP:Jaren Jackson Jr.",
+  "r|2026-12-22|7|ADD:Paul Reed|DROP:P.J. Washington"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-22T08:55-06:00",
+   "title": "\u2b06\ufe0f Upgrade: Andrew Wiggins",
+   "body": "Andrew Wiggins (MIA, 32.0 avg) is a on waivers, clears Wed 2 AM. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-22T08:55-06:00",
+   "title": "\u2b06\ufe0f Upgrade: Scotty Pippen Jr.",
+   "body": "Scotty Pippen Jr. (MEM, 30.6 avg) is a free agent, add him now. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-22T08:55-06:00",
+   "title": "\u2b06\ufe0f Upgrade: Mitchell Robinson",
+   "body": "Mitchell Robinson (BOS, 30.3 avg) is a free agent, add him now. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-22T08:55-06:00",
+   "title": "\u2b06\ufe0f Upgrade: Nikola Vucevic",
+   "body": "Nikola Vucevic (ORL, 30.2 avg) is a free agent, add him now. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-22T08:55-06:00",
+   "title": "\u2b06\ufe0f Upgrade: Reed Sheppard",
+   "body": "Reed Sheppard (HOU, 29.9 avg) is a free agent, add him now. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-22T08:55-06:00",
+   "title": "\ud83d\udcc8 Pickup: +13 this week",
+   "body": "Add Andrew Wiggins (MIA, 3 games from Wed), drop Jalen Green. About +13 points this week.",
+   "prio": 4
+  },
   {
    "at": "2026-12-22T00:59-06:00",
    "title": "Lineup check",
@@ -540,45 +585,9 @@
    "title": "\u2b06\ufe0f Upgrade: Jalen Green",
    "body": "Jalen Green (NO, 32.4 avg) is a on waivers, clears Sun 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 4
-  },
-  {
-   "at": "2026-12-04T04:13-06:00",
-   "title": "\ud83d\udcc8 Pickup: +33 this week",
-   "body": "Add Zach Edey (MEM, 1 games from today), drop Andrew Wiggins. About +33 points this week.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-02T21:49-06:00",
-   "title": "Josh Hart: back to full health",
-   "body": "Josh Hart is back to full health.\nHart (calf) will play in Wednesday's game against Milwaukee, per Jared Schwartz of the New York Post.",
-   "prio": 3
-  },
-  {
-   "at": "2026-12-02T12:10-06:00",
-   "title": "\ud83d\udea8 Josh Hart: day-to-day",
-   "body": "Josh Hart is day-to-day. He's in your lineup today.\nHart (calf) is out for Tuesday's game against the Bulls.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-02T12:10-06:00",
-   "title": "\u2b06\ufe0f Upgrade: Zach Edey",
-   "body": "Zach Edey (MEM, 33.2 avg) is a on waivers, clears Thu 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-01T12:44-06:00",
-   "title": "Josh Hart: OUT",
-   "body": "Josh Hart is OUT.\nHart (calf) is questionable for Tuesday's game against the Bulls.",
-   "prio": 3
-  },
-  {
-   "at": "2026-11-30T21:52-06:00",
-   "title": "Jaylen Brown: OUT",
-   "body": "Jaylen Brown is OUT.\nBrown (hamstring) won't play Tuesday against Memphis.",
-   "prio": 3
   }
  ],
- "at": "2026-12-22T00:59-06:00",
+ "at": "2026-12-22T08:55-06:00",
  "on": false,
  "lineup_day": "2026-12-22"
 }
