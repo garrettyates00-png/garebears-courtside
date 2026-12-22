@@ -12,7 +12,7 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "3059319": "DAY_TO_DAY",
+  "3059319": "",
   "4017837": "",
   "3147657": "",
   "3908845": "",
@@ -213,6 +213,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-21T18:24-06:00",
+   "title": "Andrew Wiggins: back to full health",
+   "body": "Andrew Wiggins is back to full health.\nWiggins (back) is available for Monday's game against the Bulls.",
+   "prio": 3
+  },
   {
    "at": "2026-12-21T11:50-06:00",
    "title": "\ud83d\udea8 Andrew Wiggins: day-to-day",
@@ -566,15 +572,9 @@
    "title": "Josh Hart: day-to-day",
    "body": "Josh Hart is day-to-day.\nHart (calf) is questionable for Sunday's game against the Hawks.",
    "prio": 3
-  },
-  {
-   "at": "2026-11-28T01:36-06:00",
-   "title": "Lineup check",
-   "body": "Donovan Mitchell doesn't play today but is in your lineup. Alex Sarr is on your bench and plays today. (9 starters aren't playing, 1 bench players are.)",
-   "prio": 4
   }
  ],
- "at": "2026-12-21T11:50-06:00",
+ "at": "2026-12-21T18:24-06:00",
  "on": false,
  "lineup_day": "2026-12-20"
 }
