@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-23",
+  "status": "error",
+  "moved": [
+   "Ja Morant: BE to UTIL, plays today (29.2 proj)",
+   "Ivica Zubac: UTIL to BE, lower projection than today's starters",
+   "John Collins: UTIL to BE, lower projection than today's starters",
+   "Josh Hart: BE to UTIL, plays today (29.6 proj)"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 23, 1:47 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-22",
   "status": "ok",
   "moved": [],
@@ -372,18 +386,5 @@
   "at": "Dec 15, 11:00 AM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-12-15",
-  "status": "saved",
-  "moved": [
-   "Jarrett Allen: BE to UTIL, plays today (35.6 proj)",
-   "Ja Morant: BE to PG, plays today (33.7 proj)",
-   "Darryn Peterson: PG to BE, slot needed for a player with a game",
-   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
-  ],
-  "at": "Dec 15, 4:20 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
