@@ -9,6 +9,20 @@
    "Josh Hart: BE to UTIL, plays today (29.6 proj)"
   ],
   "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 23, 1:50 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-23",
+  "status": "error",
+  "moved": [
+   "Ja Morant: BE to UTIL, plays today (29.2 proj)",
+   "Ivica Zubac: UTIL to BE, lower projection than today's starters",
+   "John Collins: UTIL to BE, lower projection than today's starters",
+   "Josh Hart: BE to UTIL, plays today (29.6 proj)"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
   "at": "Dec 23, 1:47 AM CT",
   "src": "schedule",
   "pass": "early"
@@ -377,14 +391,5 @@
   "at": "Dec 16, 1:26 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-15",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 15, 11:00 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
