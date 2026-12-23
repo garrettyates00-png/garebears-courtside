@@ -48,10 +48,10 @@
   3064482,
   3133628,
   3135045,
-  3138196,
   4066262,
   4277811,
   4278078,
+  4278129,
   4278585,
   4351852,
   4395723,
@@ -223,7 +223,9 @@
   "r|2026-12-21|9|ADD:Zach Edey",
   "r|2026-12-22|10|ADD:Kevin Huerter|DROP:Kingston Flemings",
   "r|2026-12-22|5|ADD:Precious Achiuwa|DROP:Jaren Jackson Jr.",
-  "r|2026-12-22|7|ADD:Paul Reed|DROP:P.J. Washington"
+  "r|2026-12-22|7|ADD:Paul Reed|DROP:P.J. Washington",
+  "r|2026-12-23|5|ADD:Cameron Johnson|DROP:Aday Mara",
+  "r|2026-12-23|5|ADD:Zaccharie Risacher|DROP:Mo Bamba"
  ],
  "seeded": true,
  "log": [
@@ -588,7 +590,7 @@
    "prio": 3
   }
  ],
- "at": "2026-12-23T01:47-06:00",
+ "at": "2026-12-23T09:42-06:00",
  "on": false,
  "lineup_day": "2026-12-22"
 }
