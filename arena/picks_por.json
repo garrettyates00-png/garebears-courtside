@@ -313,5 +313,17 @@
   "result": "L",
   "profit": -100,
   "final": "119-108"
+ },
+ {
+  "id": "401910175",
+  "date": "2026-12-24T00:30Z",
+  "opp": "BOS",
+  "home": false,
+  "kind": "total",
+  "side": "under",
+  "line": 216.5,
+  "edge": 2.6,
+  "price": -110,
+  "made": "2026-12-23T09:10:50.412910+00:00"
  }
 ]
