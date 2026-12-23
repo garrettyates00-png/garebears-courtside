@@ -12,9 +12,9 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "4017837": "",
+  "4017837": "DAY_TO_DAY",
   "3147657": "",
-  "3908845": "DAY_TO_DAY",
+  "3908845": "",
   "3062679": "",
   "4437244": ""
  },
@@ -227,6 +227,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-22T19:15-06:00",
+   "title": "Ivica Zubac: day-to-day",
+   "body": "Ivica Zubac is day-to-day.\nZubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-22T19:15-06:00",
+   "title": "John Collins: back to full health",
+   "body": "John Collins is back to full health.\nCollins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
+   "prio": 3
+  },
   {
    "at": "2026-12-22T14:47-06:00",
    "title": "Ja Morant: day-to-day",
@@ -574,21 +586,9 @@
    "title": "\ud83c\udd93 Just dropped: Quentin Grimes",
    "body": "Quentin Grimes (LAL, 28.1 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
    "prio": 3
-  },
-  {
-   "at": "2026-12-06T18:06-06:00",
-   "title": "Jarrett Allen: back to full health",
-   "body": "Jarrett Allen is back to full health.\nAllen (oblique) will play in Sunday's game against the Magic, Chris Fedor of The Cleveland Plain Dealer reports.",
-   "prio": 3
-  },
-  {
-   "at": "2026-12-05T18:55-06:00",
-   "title": "Jarrett Allen: day-to-day",
-   "body": "Jarrett Allen is day-to-day.\nAllen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-   "prio": 3
   }
  ],
- "at": "2026-12-22T14:47-06:00",
+ "at": "2026-12-22T19:15-06:00",
  "on": false,
  "lineup_day": "2026-12-22"
 }
