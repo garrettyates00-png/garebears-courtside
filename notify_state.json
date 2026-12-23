@@ -6,7 +6,7 @@
   "3917376": "",
   "4066328": "",
   "3064514": "",
-  "4279888": "DAY_TO_DAY",
+  "4279888": "OUT",
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
@@ -41,13 +41,13 @@
   2490149,
   2528210,
   2530530,
+  2583632,
   2991070,
   2991350,
   3032979,
   3059319,
   3064482,
   3133628,
-  3135045,
   4066262,
   4277811,
   4278078,
@@ -224,11 +224,24 @@
   "r|2026-12-22|10|ADD:Kevin Huerter|DROP:Kingston Flemings",
   "r|2026-12-22|5|ADD:Precious Achiuwa|DROP:Jaren Jackson Jr.",
   "r|2026-12-22|7|ADD:Paul Reed|DROP:P.J. Washington",
+  "r|2026-12-23|1|ADD:Grayson Allen|DROP:De'Anthony Melton",
   "r|2026-12-23|5|ADD:Cameron Johnson|DROP:Aday Mara",
   "r|2026-12-23|5|ADD:Zaccharie Risacher|DROP:Mo Bamba"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-23T15:15-06:00",
+   "title": "\ud83d\udea8 Ja Morant: OUT",
+   "body": "Ja Morant is OUT. He's in your lineup today. Swap in Ivica Zubac (36 avg), he plays today.\nMorant (nose) is out for Wednesday's game against the Celtics.",
+   "prio": 5
+  },
+  {
+   "at": "2026-12-23T15:15-06:00",
+   "title": "Lineup check",
+   "body": "Ja Morant is out but is in your lineup. Ivica Zubac is on your bench and plays today.",
+   "prio": 4
+  },
   {
    "at": "2026-12-22T19:15-06:00",
    "title": "Ivica Zubac: day-to-day",
@@ -576,21 +589,9 @@
    "title": "\ud83d\udcc8 Pickup: +39 this week",
    "body": "Add Zach Edey (MEM, 2 games from today), drop Mikal Bridges. About +39 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-07T15:46-06:00",
-   "title": "\ud83d\udcc8 Pickup: +24 this week",
-   "body": "Add Mitchell Robinson (BOS, 2 games from today), drop Darryn Peterson. About +24 points this week.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-07T15:46-06:00",
-   "title": "\ud83c\udd93 Just dropped: Quentin Grimes",
-   "body": "Quentin Grimes (LAL, 28.1 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
   }
  ],
- "at": "2026-12-23T09:42-06:00",
+ "at": "2026-12-23T15:15-06:00",
  "on": false,
- "lineup_day": "2026-12-22"
+ "lineup_day": "2026-12-23"
 }
