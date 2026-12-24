@@ -12,7 +12,7 @@
   "5041955": "OUT",
   "5160992": "",
   "4066354": "",
-  "4017837": "DAY_TO_DAY",
+  "4017837": "",
   "3147657": "",
   "3908845": "",
   "3062679": "",
@@ -230,6 +230,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-23T19:49-06:00",
+   "title": "Ivica Zubac: back to full health",
+   "body": "Ivica Zubac is back to full health.\nZubac (ankle) is available for Wednesday's game against the Suns.",
+   "prio": 3
+  },
   {
    "at": "2026-12-23T15:15-06:00",
    "title": "\ud83d\udea8 Ja Morant: OUT",
@@ -583,15 +589,9 @@
    "title": "\ud83d\udcc8 Pickup: +43 this week",
    "body": "Add Jalen Green (NO, 3 games from today), drop John Collins. About +43 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-07T15:46-06:00",
-   "title": "\ud83d\udcc8 Pickup: +39 this week",
-   "body": "Add Zach Edey (MEM, 2 games from today), drop Mikal Bridges. About +39 points this week.",
-   "prio": 4
   }
  ],
- "at": "2026-12-23T16:09-06:00",
+ "at": "2026-12-23T19:49-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
