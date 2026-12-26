@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-26",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 26, 10:39 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-26",
   "status": "saved",
   "moved": [
    "Jarrett Allen: UTIL to BE, slot needed for a player with a game",
@@ -386,18 +395,5 @@
   "at": "Dec 18, 1:11 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-17",
-  "status": "saved",
-  "moved": [
-   "Jaylen Brown: IR to UTIL",
-   "Darryn Peterson: BE to IR",
-   "Mikal Bridges: UTIL to BE"
-  ],
-  "custom": true,
-  "at": "Dec 17, 4:04 PM CT",
-  "src": "button",
-  "pass": ""
  }
 ]
