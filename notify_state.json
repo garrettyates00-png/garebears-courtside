@@ -41,7 +41,6 @@
   2490149,
   2528210,
   2530530,
-  2583632,
   2991070,
   2991350,
   3032979,
@@ -60,6 +59,7 @@
   4432241,
   4432810,
   4432848,
+  4592691,
   4593125,
   4594327,
   4601023,
@@ -228,7 +228,8 @@
   "r|2026-12-23|5|ADD:Cameron Johnson|DROP:Aday Mara",
   "r|2026-12-23|5|ADD:Zaccharie Risacher|DROP:Mo Bamba",
   "r|2026-12-24|1|ADD:Aday Mara|DROP:Brice Sensabaugh",
-  "r|2026-12-24|8|ADD:Jaren Jackson Jr.|DROP:De'Andre Hunter"
+  "r|2026-12-24|8|ADD:Jaren Jackson Jr.|DROP:De'Andre Hunter",
+  "r|2026-12-26|5|ADD:De'Andre Hunter|DROP:Jake LaRavia"
  ],
  "seeded": true,
  "log": [
@@ -593,7 +594,7 @@
    "prio": 4
   }
  ],
- "at": "2026-12-25T19:40-06:00",
+ "at": "2026-12-26T02:31-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }

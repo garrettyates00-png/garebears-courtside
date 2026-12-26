@@ -1,6 +1,23 @@
 [
  {
   "date": "2026-12-26",
+  "status": "saved",
+  "moved": [
+   "Jarrett Allen: UTIL to BE, slot needed for a player with a game",
+   "Ja Morant: BE to UTIL, plays today (34.4 proj)",
+   "Alex Sarr: BE to UTIL, plays today (31.5 proj)",
+   "Payton Pritchard: UTIL to BE, slot needed for a player with a game",
+   "Mikal Bridges: SF to BE, slot needed for a player with a game",
+   "John Collins: BE to UTIL, plays today (28.2 proj)",
+   "Josh Hart: UTIL to BE, slot needed for a player with a game",
+   "Jalen Green: BE to SF, plays today (25.3 proj)"
+  ],
+  "at": "Dec 26, 2:31 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
+  "date": "2026-12-26",
   "status": "error",
   "moved": [
    "Jarrett Allen: UTIL to BE, slot needed for a player with a game",
@@ -382,14 +399,5 @@
   "at": "Dec 17, 4:04 PM CT",
   "src": "button",
   "pass": ""
- },
- {
-  "date": "2026-12-17",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 17, 10:56 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
