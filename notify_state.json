@@ -6,7 +6,7 @@
   "3917376": "",
   "4066328": "",
   "3064514": "",
-  "4279888": "DAY_TO_DAY",
+  "4279888": "",
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
@@ -232,6 +232,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-25T19:40-06:00",
+   "title": "Ja Morant: back to full health",
+   "body": "Ja Morant is back to full health.\nMorant (nose) will be available for Saturday's game against the Wizards.",
+   "prio": 3
+  },
   {
    "at": "2026-12-25T10:29-06:00",
    "title": "Ja Morant: day-to-day",
@@ -585,15 +591,9 @@
    "title": "\ud83d\udcc8 Pickup: +42 this week",
    "body": "Add Zach Edey (MEM, 2 games from today), drop Andrew Wiggins. About +42 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-08T01:36-06:00",
-   "title": "\ud83c\udd93 Just dropped: Reed Sheppard",
-   "body": "Reed Sheppard (HOU, 29.9 avg) is now available, on waivers until Wed 2 AM. Your weakest healthy player is Darryn Peterson (29.1).",
-   "prio": 3
   }
  ],
- "at": "2026-12-25T15:32-06:00",
+ "at": "2026-12-25T19:40-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
