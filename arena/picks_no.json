@@ -433,5 +433,17 @@
   "result": "W",
   "profit": 90.91,
   "final": "90-102"
+ },
+ {
+  "id": "401910190",
+  "date": "2026-12-26T23:00Z",
+  "opp": "BKN",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": -2.5,
+  "edge": 1.8,
+  "price": -110,
+  "made": "2026-12-26T19:44:55.028934+00:00"
  }
 ]
