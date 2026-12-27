@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-27",
+  "status": "error",
+  "moved": [
+   "Jarrett Allen: BE to UTIL, plays today (36.2 proj)",
+   "Norman Powell: G to BE, slot needed for a player with a game",
+   "Mikal Bridges: BE to G, plays today (29.1 proj)",
+   "John Collins: UTIL to BE, lower projection than today's starters",
+   "Josh Hart: BE to SF, plays today (30.0 proj)",
+   "Jalen Green: SF to BE, slot needed for a player with a game"
+  ],
+  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
+  "at": "Dec 27, 1:46 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-26",
   "status": "ok",
   "moved": [],
@@ -377,22 +393,6 @@
    "John Collins: BE to UTIL, plays today (27.6 proj)"
   ],
   "at": "Dec 18, 2:42 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-12-18",
-  "status": "error",
-  "moved": [
-   "Jaylen Brown: UTIL to BE, slot needed for a player with a game",
-   "Ja Morant: UTIL to BE, slot needed for a player with a game",
-   "Andrew Wiggins: BE to UTIL, plays today (24.0 proj)",
-   "Ivica Zubac: UTIL to BE, slot needed for a player with a game",
-   "Mikal Bridges: BE to UTIL, plays today (28.1 proj)",
-   "John Collins: BE to UTIL, plays today (27.6 proj)"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Dec 18, 1:11 AM CT",
   "src": "schedule",
   "pass": "early"
  }
