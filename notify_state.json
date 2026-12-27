@@ -14,7 +14,7 @@
   "4066354": "",
   "4017837": "",
   "3147657": "",
-  "3908845": "DAY_TO_DAY",
+  "3908845": "OUT",
   "3062679": "",
   "4437244": ""
  },
@@ -235,6 +235,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-27T15:23-06:00",
+   "title": "John Collins: OUT",
+   "body": "John Collins is OUT.\nCollins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+   "prio": 3
+  },
   {
    "at": "2026-12-27T04:04-06:00",
    "title": "John Collins: day-to-day",
@@ -588,15 +594,9 @@
    "title": "Norman Powell: back to full health",
    "body": "Norman Powell is back to full health.\nPowell (hamstring) is off the injury report for Thursday's game against Orlando.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-08T22:43-06:00",
-   "title": "\ud83d\udcc8 Pickup: +13 this week",
-   "body": "Add Jalen Green (NO, 2 games from Wed), drop Andrew Wiggins. About +13 points this week.",
-   "prio": 4
   }
  ],
- "at": "2026-12-27T10:55-06:00",
+ "at": "2026-12-27T15:23-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
