@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-27",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 27, 10:55 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-27",
   "status": "saved",
   "moved": [
    "Jarrett Allen: BE to UTIL, plays today (36.2 proj)",
@@ -386,14 +395,5 @@
   "at": "Dec 19, 12:57 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-18",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 18, 11:54 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
