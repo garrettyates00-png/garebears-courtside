@@ -14,7 +14,7 @@
   "4066354": "",
   "4017837": "",
   "3147657": "",
-  "3908845": "OUT",
+  "3908845": "DAY_TO_DAY",
   "3062679": "",
   "4437244": ""
  },
@@ -230,10 +230,17 @@
   "r|2026-12-24|1|ADD:Aday Mara|DROP:Brice Sensabaugh",
   "r|2026-12-24|8|ADD:Jaren Jackson Jr.|DROP:De'Andre Hunter",
   "r|2026-12-26|10|ADD:Quentin Grimes",
-  "r|2026-12-26|5|ADD:De'Andre Hunter|DROP:Jake LaRavia"
+  "r|2026-12-26|5|ADD:De'Andre Hunter|DROP:Jake LaRavia",
+  "r|2026-12-27|5|ADD:Jaxson Hayes|DROP:Ja'Kobe Walter"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-27T04:04-06:00",
+   "title": "John Collins: day-to-day",
+   "body": "John Collins is day-to-day.\nCollins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
+   "prio": 3
+  },
   {
    "at": "2026-12-26T20:49-06:00",
    "title": "\ud83d\udea8 John Collins: OUT",
@@ -587,15 +594,9 @@
    "title": "\ud83d\udcc8 Pickup: +13 this week",
    "body": "Add Jalen Green (NO, 2 games from Wed), drop Andrew Wiggins. About +13 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-08T22:43-06:00",
-   "title": "\ud83d\udcc8 Pickup: +9 this week",
-   "body": "Add Ryan Rollins (MIL, 2 games from Wed), drop John Collins. About +9 points this week.",
-   "prio": 4
   }
  ],
- "at": "2026-12-26T23:01-06:00",
+ "at": "2026-12-27T04:04-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
