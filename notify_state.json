@@ -14,7 +14,7 @@
   "4066354": "",
   "4017837": "",
   "3147657": "",
-  "3908845": "OUT",
+  "3908845": "DAY_TO_DAY",
   "3062679": "",
   "4437244": ""
  },
@@ -31,7 +31,8 @@
   "4711272": 29.9
  },
  "stream": {
-  "11|4351852|4437244": "2026-12-28"
+  "11|4351852|4437244": "2026-12-28",
+  "11|6478|3908845": "2026-12-28"
  },
  "fa_ids": [
   6478,
@@ -235,6 +236,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-28T14:05-06:00",
+   "title": "John Collins: day-to-day",
+   "body": "John Collins is day-to-day.\nCollins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-28T14:05-06:00",
+   "title": "\ud83d\udcc8 Pickup: +50 this week",
+   "body": "Add Nikola Vucevic (ORL, 4 games from today), drop John Collins. About +50 points this week, about 22 less after that.",
+   "prio": 4
+  },
   {
    "at": "2026-12-28T03:40-06:00",
    "title": "\ud83d\udcc8 Pickup: +21 this week",
@@ -582,21 +595,9 @@
    "title": "\ud83d\udcc8 Pickup: +18 this week",
    "body": "Add Zach Edey (MEM, 3 games from Tue), drop Andrew Wiggins. About +18 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-13T14:27-06:00",
-   "title": "Payton Pritchard: OUT",
-   "body": "Payton Pritchard is OUT.\nPritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
-   "prio": 3
-  },
-  {
-   "at": "2026-12-12T19:30-06:00",
-   "title": "Norman Powell: OUT",
-   "body": "Norman Powell is OUT.\nPowell (hamstring management) is out for Sunday's game against the Rockets.",
-   "prio": 3
   }
  ],
- "at": "2026-12-28T03:40-06:00",
+ "at": "2026-12-28T14:05-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
