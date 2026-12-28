@@ -31,9 +31,7 @@
   "4711272": 29.9
  },
  "stream": {
-  "10|3059319|3908845": "2026-12-21",
-  "10|3059319|4437244": "2026-12-22",
-  "10|4431785|4437244": "2026-12-22"
+  "11|4351852|4437244": "2026-12-28"
  },
  "fa_ids": [
   6478,
@@ -52,11 +50,11 @@
   4277811,
   4278078,
   4278129,
-  4278585,
   4351852,
   4395723,
   4431785,
   4432241,
+  4432582,
   4432810,
   4432848,
   4592691,
@@ -231,10 +229,30 @@
   "r|2026-12-24|8|ADD:Jaren Jackson Jr.|DROP:De'Andre Hunter",
   "r|2026-12-26|10|ADD:Quentin Grimes",
   "r|2026-12-26|5|ADD:De'Andre Hunter|DROP:Jake LaRavia",
-  "r|2026-12-27|5|ADD:Jaxson Hayes|DROP:Ja'Kobe Walter"
+  "r|2026-12-27|5|ADD:Jaxson Hayes|DROP:Ja'Kobe Walter",
+  "r|2026-12-28|10|ADD:Collin Gillespie|DROP:Kevin Huerter",
+  "r|2026-12-28|10|ADD:Sam Merrill|DROP:Aaron Nesmith"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-28T03:40-06:00",
+   "title": "\ud83d\udcc8 Pickup: +21 this week",
+   "body": "Add Mitchell Robinson (BOS, 4 games from today), drop Jalen Green. About +21 points this week.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-28T03:40-06:00",
+   "title": "\ud83d\udc40 Jacob's Globetrotters made a move",
+   "body": "Your opponent added Sam Merrill.",
+   "prio": 2
+  },
+  {
+   "at": "2026-12-28T03:40-06:00",
+   "title": "\ud83d\udc40 Jacob's Globetrotters made a move",
+   "body": "Your opponent added Collin Gillespie.",
+   "prio": 2
+  },
   {
    "at": "2026-12-27T15:23-06:00",
    "title": "John Collins: OUT",
@@ -576,27 +594,9 @@
    "title": "Norman Powell: OUT",
    "body": "Norman Powell is OUT.\nPowell (hamstring management) is out for Sunday's game against the Rockets.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-12T19:30-06:00",
-   "title": "\ud83d\udcc8 Pickup: +32 this week",
-   "body": "Add Jalen Green (NO, 1 games from Sun), drop Darryn Peterson. About +32 points this week.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-12T00:07-06:00",
-   "title": "Lineup check",
-   "body": "Julius Randle doesn't play today but is in your lineup. Andrew Wiggins is on your bench and plays today. (3 starters aren't playing, 1 bench players are.)",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-10T02:14-06:00",
-   "title": "Norman Powell: back to full health",
-   "body": "Norman Powell is back to full health.\nPowell (hamstring) is off the injury report for Thursday's game against Orlando.",
-   "prio": 3
   }
  ],
- "at": "2026-12-27T19:38-06:00",
+ "at": "2026-12-28T03:40-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
