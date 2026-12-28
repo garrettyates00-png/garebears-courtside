@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-28",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 28, 11:03 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-28",
   "status": "saved",
   "moved": [
    "Payton Pritchard: BE to G, plays today (28.5 proj)",
@@ -385,16 +394,5 @@
   "at": "Dec 19, 11:17 AM CT",
   "src": "schedule",
   "pass": "late"
- },
- {
-  "date": "2026-12-19",
-  "status": "saved",
-  "moved": [
-   "Ja Morant: BE to UTIL, plays today (34.4 proj)",
-   "Andrew Wiggins: UTIL to BE, slot needed for a player with a game"
-  ],
-  "at": "Dec 19, 3:37 AM CT",
-  "src": "schedule",
-  "pass": "early"
  }
 ]
