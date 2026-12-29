@@ -32,7 +32,9 @@
  },
  "stream": {
   "11|4351852|4437244": "2026-12-28",
-  "11|6478|3908845": "2026-12-28"
+  "11|6478|3908845": "2026-12-28",
+  "11|6478|4437244": "2026-12-28",
+  "11|4711272|3908845": "2026-12-28"
  },
  "fa_ids": [
   6478,
@@ -236,6 +238,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-28T21:37-06:00",
+   "title": "\ud83d\udcc8 Pickup: +46 this week",
+   "body": "Add Nikola Vucevic (ORL, 4 games from Tue), drop Jalen Green. About +46 points this week.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-28T21:37-06:00",
+   "title": "\ud83d\udcc8 Pickup: +49 this week",
+   "body": "Add Reed Sheppard (HOU, 4 games from Tue), drop John Collins. About +49 points this week, about 26 less after that.",
+   "prio": 4
+  },
   {
    "at": "2026-12-28T14:05-06:00",
    "title": "John Collins: day-to-day",
@@ -583,21 +597,9 @@
    "title": "\ud83d\udcc8 Pickup: +41 this week",
    "body": "Add Jalen Green (NO, 3 games from Tue), drop Mikal Bridges. About +41 points this week, about 5 less after that.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-14T17:24-06:00",
-   "title": "\ud83d\udcc8 Pickup: +37 this week",
-   "body": "Add Ryan Rollins (MIL, 3 games from Tue), drop Josh Hart. About +37 points this week, about 15 less after that.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-14T17:24-06:00",
-   "title": "\ud83d\udcc8 Pickup: +18 this week",
-   "body": "Add Zach Edey (MEM, 3 games from Tue), drop Andrew Wiggins. About +18 points this week.",
-   "prio": 4
   }
  ],
- "at": "2026-12-28T14:45-06:00",
+ "at": "2026-12-28T21:37-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
