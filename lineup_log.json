@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-29",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 29, 10:45 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-29",
   "status": "saved",
   "moved": [
    "Norman Powell: BE to SF, plays today (31.6 proj)",
@@ -378,22 +387,6 @@
   ],
   "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
   "at": "Dec 20, 1:56 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-12-20",
-  "status": "error",
-  "moved": [
-   "Ja Morant: UTIL to BE, slot needed for a player with a game",
-   "Payton Pritchard: BE to SG, plays today (28.6 proj)",
-   "Andrew Wiggins: BE to UTIL, plays today (20.4 proj)",
-   "Ivica Zubac: BE to UTIL, plays today (33.4 proj)",
-   "Mikal Bridges: UTIL to BE, slot needed for a player with a game",
-   "Josh Hart: SG to BE, slot needed for a player with a game"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Dec 20, 1:05 AM CT",
   "src": "schedule",
   "pass": "early"
  }
