@@ -3,7 +3,7 @@
   "4594268": "OUT",
   "3908809": "",
   "4066261": "",
-  "3917376": "DAY_TO_DAY",
+  "3917376": "OUT",
   "4066328": "",
   "3064514": "",
   "4279888": "",
@@ -239,6 +239,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-29T15:42-06:00",
+   "title": "\ud83d\udea8 Jaylen Brown: OUT",
+   "body": "Jaylen Brown is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Andrew Wiggins (MIA, 32 avg) does.\nBrown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+   "prio": 5
+  },
   {
    "at": "2026-12-29T13:52-06:00",
    "title": "\ud83d\udea8 Jaylen Brown: day-to-day",
@@ -592,15 +598,9 @@
    "title": "\ud83d\udcc8 Pickup: +20 this week",
    "body": "Add Jalen Green (NO, 3 games from today), drop Payton Pritchard. About +20 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-15T11:00-06:00",
-   "title": "\ud83d\udcc8 Pickup: +17 this week",
-   "body": "Add Tobias Harris (SA, 4 games from today), drop Darryn Peterson. About +17 points this week.",
-   "prio": 4
   }
  ],
- "at": "2026-12-29T13:52-06:00",
+ "at": "2026-12-29T15:42-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
