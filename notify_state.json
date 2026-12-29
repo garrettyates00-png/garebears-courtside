@@ -3,7 +3,7 @@
   "4594268": "OUT",
   "3908809": "",
   "4066261": "",
-  "3917376": "",
+  "3917376": "DAY_TO_DAY",
   "4066328": "",
   "3064514": "",
   "4279888": "",
@@ -14,7 +14,7 @@
   "4066354": "",
   "4017837": "",
   "3147657": "",
-  "3908845": "DAY_TO_DAY",
+  "3908845": "OUT",
   "3062679": "",
   "4437244": ""
  },
@@ -239,6 +239,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-29T13:52-06:00",
+   "title": "\ud83d\udea8 Jaylen Brown: day-to-day",
+   "body": "Jaylen Brown is day-to-day. He's in your lineup today.\nBrown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+   "prio": 4
+  },
+  {
+   "at": "2026-12-29T13:52-06:00",
+   "title": "John Collins: OUT",
+   "body": "John Collins is OUT.\nPistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
+   "prio": 3
+  },
   {
    "at": "2026-12-28T21:37-06:00",
    "title": "\ud83d\udcc8 Pickup: +46 this week",
@@ -586,21 +598,9 @@
    "title": "\ud83d\udcc8 Pickup: +17 this week",
    "body": "Add Tobias Harris (SA, 4 games from today), drop Darryn Peterson. About +17 points this week.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-14T17:24-06:00",
-   "title": "Norman Powell: back to full health",
-   "body": "Norman Powell is back to full health.\nPowell (hamstring) isn't listed on the injury report for Monday's game against Miami.",
-   "prio": 3
-  },
-  {
-   "at": "2026-12-14T17:24-06:00",
-   "title": "\ud83d\udcc8 Pickup: +41 this week",
-   "body": "Add Jalen Green (NO, 3 games from Tue), drop Mikal Bridges. About +41 points this week, about 5 less after that.",
-   "prio": 4
   }
  ],
- "at": "2026-12-29T05:39-06:00",
+ "at": "2026-12-29T13:52-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
