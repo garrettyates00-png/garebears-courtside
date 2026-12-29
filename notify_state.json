@@ -69,11 +69,11 @@
   4683688,
   4683766,
   4684793,
-  4711272,
   4845374,
   4900671,
   5061589,
   5101761,
+  5105550,
   5107173,
   5149077,
   5254165
@@ -234,7 +234,8 @@
   "r|2026-12-26|5|ADD:De'Andre Hunter|DROP:Jake LaRavia",
   "r|2026-12-27|5|ADD:Jaxson Hayes|DROP:Ja'Kobe Walter",
   "r|2026-12-28|10|ADD:Collin Gillespie|DROP:Kevin Huerter",
-  "r|2026-12-28|10|ADD:Sam Merrill|DROP:Aaron Nesmith"
+  "r|2026-12-28|10|ADD:Sam Merrill|DROP:Aaron Nesmith",
+  "r|2026-12-29|9|ADD:Reed Sheppard"
  ],
  "seeded": true,
  "log": [
@@ -599,7 +600,7 @@
    "prio": 4
   }
  ],
- "at": "2026-12-28T21:37-06:00",
+ "at": "2026-12-29T05:39-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
