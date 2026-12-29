@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-29",
+  "status": "saved",
+  "moved": [
+   "Norman Powell: BE to SF, plays today (31.6 proj)",
+   "Jalen Green: SF to BE, slot needed for a player with a game"
+  ],
+  "at": "Dec 29, 2:49 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-28",
   "status": "ok",
   "moved": [],
@@ -385,14 +396,5 @@
   "at": "Dec 20, 1:05 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-19",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 19, 11:17 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
