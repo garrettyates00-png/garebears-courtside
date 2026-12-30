@@ -3,7 +3,7 @@
   "4594268": "OUT",
   "3908809": "",
   "4066261": "",
-  "3917376": "DAY_TO_DAY",
+  "3917376": "",
   "4066328": "",
   "3064514": "",
   "4279888": "",
@@ -56,6 +56,7 @@
   4278129,
   4351852,
   4395723,
+  4397136,
   4431785,
   4432241,
   4432582,
@@ -71,7 +72,6 @@
   4683766,
   4684793,
   4845374,
-  4900671,
   5061589,
   5101761,
   5105550,
@@ -237,10 +237,17 @@
   "r|2026-12-28|10|ADD:Collin Gillespie|DROP:Kevin Huerter",
   "r|2026-12-28|10|ADD:Sam Merrill|DROP:Aaron Nesmith",
   "r|2026-12-29|9|ADD:Reed Sheppard",
-  "r|2026-12-30|10|ADD:Brandon Williams|DROP:Sam Merrill"
+  "r|2026-12-30|10|ADD:Brandon Williams|DROP:Sam Merrill",
+  "r|2026-12-30|7|ADD:Dominick Barlow|DROP:Saddiq Bey"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-30T16:25-06:00",
+   "title": "Jaylen Brown: back to full health",
+   "body": "Jaylen Brown is back to full health.\nBrown (hamstring) is not on the injury report for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+   "prio": 3
+  },
   {
    "at": "2026-12-30T10:28-06:00",
    "title": "\ud83d\udc40 Jacob's Globetrotters made a move",
@@ -594,15 +601,9 @@
    "title": "Darryn Peterson: OUT",
    "body": "Darryn Peterson is OUT.\nPeterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-15T18:46-06:00",
-   "title": "Alex Sarr: day-to-day",
-   "body": "Alex Sarr is day-to-day.\nSarr (foot) is questionable for Wednesday's game against the Celtics.",
-   "prio": 3
   }
  ],
- "at": "2026-12-30T10:28-06:00",
+ "at": "2026-12-30T16:25-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
