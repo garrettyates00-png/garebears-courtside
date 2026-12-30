@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-30",
+  "status": "saved",
+  "moved": [
+   "Jarrett Allen: UTIL to BE, slot needed for a player with a game",
+   "Julius Randle: F to BE, slot needed for a player with a game",
+   "Ja Morant: UTIL to BE, slot needed for a player with a game",
+   "Mikal Bridges: BE to F, plays today (29.4 proj)",
+   "Josh Hart: BE to UTIL, plays today (30.0 proj)",
+   "Jalen Green: BE to UTIL, plays today (24.9 proj)"
+  ],
+  "at": "Dec 30, 2:32 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-29",
   "status": "ok",
   "moved": [],
@@ -371,22 +386,6 @@
    "Josh Hart: SG to BE, slot needed for a player with a game"
   ],
   "at": "Dec 20, 3:43 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-12-20",
-  "status": "error",
-  "moved": [
-   "Ja Morant: UTIL to BE, slot needed for a player with a game",
-   "Payton Pritchard: BE to SG, plays today (28.6 proj)",
-   "Andrew Wiggins: BE to UTIL, plays today (20.4 proj)",
-   "Ivica Zubac: BE to UTIL, plays today (33.4 proj)",
-   "Mikal Bridges: UTIL to BE, slot needed for a player with a game",
-   "Josh Hart: SG to BE, slot needed for a player with a game"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Dec 20, 1:56 AM CT",
   "src": "schedule",
   "pass": "early"
  }

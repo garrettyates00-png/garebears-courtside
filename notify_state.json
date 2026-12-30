@@ -3,7 +3,7 @@
   "4594268": "OUT",
   "3908809": "",
   "4066261": "",
-  "3917376": "OUT",
+  "3917376": "DAY_TO_DAY",
   "4066328": "",
   "3064514": "",
   "4279888": "",
@@ -240,6 +240,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-30T02:32-06:00",
+   "title": "\ud83d\udea8 Jaylen Brown: day-to-day",
+   "body": "Jaylen Brown is day-to-day. He's in your lineup today.\nBrown (hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+   "prio": 4
+  },
   {
    "at": "2026-12-29T19:17-06:00",
    "title": "\u2b06\ufe0f Upgrade: CJ McCollum",
@@ -593,15 +599,9 @@
    "title": "Darryn Peterson: day-to-day",
    "body": "Darryn Peterson is day-to-day.\nLaMelo Ball gets a flagrant for tripping Darryn Peterson",
    "prio": 3
-  },
-  {
-   "at": "2026-12-15T11:00-06:00",
-   "title": "Payton Pritchard: day-to-day",
-   "body": "Payton Pritchard is day-to-day.\nPritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
-   "prio": 3
   }
  ],
- "at": "2026-12-29T19:17-06:00",
+ "at": "2026-12-30T02:32-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
