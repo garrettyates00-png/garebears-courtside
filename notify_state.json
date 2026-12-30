@@ -236,10 +236,17 @@
   "r|2026-12-27|5|ADD:Jaxson Hayes|DROP:Ja'Kobe Walter",
   "r|2026-12-28|10|ADD:Collin Gillespie|DROP:Kevin Huerter",
   "r|2026-12-28|10|ADD:Sam Merrill|DROP:Aaron Nesmith",
-  "r|2026-12-29|9|ADD:Reed Sheppard"
+  "r|2026-12-29|9|ADD:Reed Sheppard",
+  "r|2026-12-30|10|ADD:Brandon Williams|DROP:Sam Merrill"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-30T10:28-06:00",
+   "title": "\ud83d\udc40 Jacob's Globetrotters made a move",
+   "body": "Your opponent added Brandon Williams.",
+   "prio": 2
+  },
   {
    "at": "2026-12-30T02:32-06:00",
    "title": "\ud83d\udea8 Jaylen Brown: day-to-day",
@@ -593,15 +600,9 @@
    "title": "Alex Sarr: day-to-day",
    "body": "Alex Sarr is day-to-day.\nSarr (foot) is questionable for Wednesday's game against the Celtics.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-15T11:00-06:00",
-   "title": "Darryn Peterson: day-to-day",
-   "body": "Darryn Peterson is day-to-day.\nLaMelo Ball gets a flagrant for tripping Darryn Peterson",
-   "prio": 3
   }
  ],
- "at": "2026-12-30T02:32-06:00",
+ "at": "2026-12-30T10:28-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
