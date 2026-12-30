@@ -448,5 +448,17 @@
   "result": "W",
   "profit": 90.91,
   "final": "134-120"
+ },
+ {
+  "id": "401910222",
+  "date": "2026-12-31T01:00Z",
+  "opp": "CHI",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": 12.5,
+  "edge": 1.4,
+  "price": -110,
+  "made": "2026-12-30T18:44:42.794884+00:00"
  }
 ]
