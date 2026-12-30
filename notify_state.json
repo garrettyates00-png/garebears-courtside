@@ -28,7 +28,8 @@
   "4431785": 30.6,
   "4351852": 30.3,
   "6478": 30.2,
-  "4711272": 29.9
+  "4711272": 29.9,
+  "2490149": 32.4
  },
  "stream": {
   "11|4351852|4437244": "2026-12-28",
@@ -239,6 +240,12 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-29T19:17-06:00",
+   "title": "\u2b06\ufe0f Upgrade: CJ McCollum",
+   "body": "CJ McCollum (ATL, 32.4 avg) is a free agent, add him now. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 4
+  },
   {
    "at": "2026-12-29T15:42-06:00",
    "title": "\ud83d\udea8 Jaylen Brown: OUT",
@@ -592,15 +599,9 @@
    "title": "Payton Pritchard: day-to-day",
    "body": "Payton Pritchard is day-to-day.\nPritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-15T11:00-06:00",
-   "title": "\ud83d\udcc8 Pickup: +20 this week",
-   "body": "Add Jalen Green (NO, 3 games from today), drop Payton Pritchard. About +20 points this week.",
-   "prio": 4
   }
  ],
- "at": "2026-12-29T15:42-06:00",
+ "at": "2026-12-29T19:17-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
