@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-31",
+  "status": "saved",
+  "moved": [
+   "Jarrett Allen: BE to UTIL, plays today (36.2 proj)",
+   "Julius Randle: BE to UTIL, plays today (36.8 proj)",
+   "Ausar Thompson: UTIL to BE, slot needed for a player with a game",
+   "Alex Sarr: UTIL to BE, slot needed for a player with a game"
+  ],
+  "at": "Dec 31, 2:35 AM CT",
+  "src": "schedule",
+  "pass": "early"
+ },
+ {
   "date": "2026-12-30",
   "status": "ok",
   "moved": [],
@@ -373,14 +386,5 @@
   "at": "Dec 21, 1:48 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-20",
-  "status": "ok",
-  "moved": [],
-  "note": "Lineup was already optimal.",
-  "at": "Dec 20, 11:29 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
