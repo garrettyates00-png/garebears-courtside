@@ -328,5 +328,17 @@
   "result": "L",
   "profit": -100,
   "final": "104-123"
+ },
+ {
+  "id": "401910221",
+  "date": "2026-12-31T00:30Z",
+  "opp": "TOR",
+  "home": false,
+  "kind": "total",
+  "side": "under",
+  "line": 218.5,
+  "edge": 1.1,
+  "price": -110,
+  "made": "2026-12-31T00:08:46.956178+00:00"
  }
 ]
