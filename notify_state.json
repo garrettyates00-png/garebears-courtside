@@ -45,11 +45,11 @@
   2530530,
   2583632,
   2991070,
-  2991350,
   3032979,
   3059319,
   3064482,
   3133628,
+  4066211,
   4066262,
   4277811,
   4278078,
@@ -237,11 +237,24 @@
   "r|2026-12-28|10|ADD:Collin Gillespie|DROP:Kevin Huerter",
   "r|2026-12-28|10|ADD:Sam Merrill|DROP:Aaron Nesmith",
   "r|2026-12-29|9|ADD:Reed Sheppard",
+  "r|2026-12-30|10|ADD:Alex Caruso|DROP:Bones Hyland",
   "r|2026-12-30|10|ADD:Brandon Williams|DROP:Sam Merrill",
   "r|2026-12-30|7|ADD:Dominick Barlow|DROP:Saddiq Bey"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-30T23:21-06:00",
+   "title": "\ud83c\udd93 Just dropped: Robert Williams III",
+   "body": "Robert Williams III (POR, 26.9 avg) is now available. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 3
+  },
+  {
+   "at": "2026-12-30T23:21-06:00",
+   "title": "\ud83d\udc40 Jacob's Globetrotters made a move",
+   "body": "Your opponent added Alex Caruso.",
+   "prio": 2
+  },
   {
    "at": "2026-12-30T16:25-06:00",
    "title": "Jaylen Brown: back to full health",
@@ -589,21 +602,9 @@
    "title": "Payton Pritchard: back to full health",
    "body": "Payton Pritchard is back to full health.\nPritchard is available for Wednesday's game against the Wizards, Bobby Manning of CLNS Media reports.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-16T01:59-06:00",
-   "title": "Lineup check",
-   "body": "Ja Morant doesn't play today but is in your lineup. Ivica Zubac is on your bench and plays today.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-15T18:46-06:00",
-   "title": "Darryn Peterson: OUT",
-   "body": "Darryn Peterson is OUT.\nPeterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "prio": 3
   }
  ],
- "at": "2026-12-30T21:00-06:00",
+ "at": "2026-12-30T23:21-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
