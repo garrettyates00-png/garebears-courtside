@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-31",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Dec 31, 10:41 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2026-12-31",
   "status": "saved",
   "moved": [
    "Jarrett Allen: BE to UTIL, plays today (36.2 proj)",
@@ -366,24 +375,6 @@
   ],
   "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
   "at": "Dec 21, 1:53 AM CT",
-  "src": "schedule",
-  "pass": "early"
- },
- {
-  "date": "2026-12-21",
-  "status": "error",
-  "moved": [
-   "Jaylen Brown: BE to F, plays today (37.3 proj)",
-   "Ja Morant: BE to UTIL, plays today (35.1 proj)",
-   "Alex Sarr: F to BE, slot needed for a player with a game",
-   "Payton Pritchard: SG to BE, slot needed for a player with a game",
-   "Andrew Wiggins: UTIL to BE, out",
-   "Mikal Bridges: BE to SG, plays today (28.5 proj)",
-   "John Collins: UTIL to BE, slot needed for a player with a game",
-   "Josh Hart: BE to UTIL, plays today (29.6 proj)"
-  ],
-  "error": "ESPN said 409: {\"messages\":[\"Transaction type can only be executed in the current scoring period\"],\"details\":[{\"message\":\"Transaction type can only be executed in the current scoring period\",\"shortMessage\":\"Transaction type can only be executed in the current scoring period\",\"resolution\":null,\"type\":\"TRAN_INVALID_",
-  "at": "Dec 21, 1:48 AM CT",
   "src": "schedule",
   "pass": "early"
  }
