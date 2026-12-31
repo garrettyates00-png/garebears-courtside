@@ -433,5 +433,17 @@
   "result": "W",
   "profit": 90.91,
   "final": "101-113"
+ },
+ {
+  "id": "401910230",
+  "date": "2026-12-31T21:00Z",
+  "opp": "MIN",
+  "home": false,
+  "kind": "spread",
+  "side": "them",
+  "line": 2.5,
+  "edge": 9.8,
+  "price": -110,
+  "made": "2026-12-31T14:56:58.638925+00:00"
  }
 ]
