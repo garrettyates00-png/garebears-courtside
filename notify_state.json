@@ -239,10 +239,18 @@
   "r|2026-12-29|9|ADD:Reed Sheppard",
   "r|2026-12-30|10|ADD:Alex Caruso|DROP:Bones Hyland",
   "r|2026-12-30|10|ADD:Brandon Williams|DROP:Sam Merrill",
-  "r|2026-12-30|7|ADD:Dominick Barlow|DROP:Saddiq Bey"
+  "r|2026-12-30|7|ADD:Dominick Barlow|DROP:Saddiq Bey",
+  "r|2026-12-31|10|ADD:Aaron Nesmith|DROP:Brandon Williams",
+  "r|2026-12-31|7|ADD:Donte DiVincenzo|DROP:Dominick Barlow"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2026-12-31T12:08-06:00",
+   "title": "\ud83d\udc40 Jacob's Globetrotters made a move",
+   "body": "Your opponent added Aaron Nesmith.",
+   "prio": 2
+  },
   {
    "at": "2026-12-30T23:21-06:00",
    "title": "\ud83c\udd93 Just dropped: Robert Williams III",
@@ -596,15 +604,9 @@
    "title": "Alex Sarr: back to full health",
    "body": "Alex Sarr is back to full health.\nSarr (foot) is questionable for Wednesday's game against the Celtics.",
    "prio": 3
-  },
-  {
-   "at": "2026-12-16T12:52-06:00",
-   "title": "Payton Pritchard: back to full health",
-   "body": "Payton Pritchard is back to full health.\nPritchard is available for Wednesday's game against the Wizards, Bobby Manning of CLNS Media reports.",
-   "prio": 3
   }
  ],
- "at": "2026-12-31T04:36-06:00",
+ "at": "2026-12-31T12:08-06:00",
  "on": false,
  "lineup_day": "2026-12-23"
 }
