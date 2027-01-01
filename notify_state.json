@@ -242,10 +242,17 @@
   "r|2026-12-30|10|ADD:Brandon Williams|DROP:Sam Merrill",
   "r|2026-12-30|7|ADD:Dominick Barlow|DROP:Saddiq Bey",
   "r|2026-12-31|10|ADD:Aaron Nesmith|DROP:Brandon Williams",
+  "r|2026-12-31|7|ADD:Dominick Barlow|DROP:Donte DiVincenzo",
   "r|2026-12-31|7|ADD:Donte DiVincenzo|DROP:Dominick Barlow"
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2027-01-01T00:36-06:00",
+   "title": "Lineup check",
+   "body": "Donovan Mitchell doesn't play today but is in your lineup. Alex Sarr is on your bench and plays today. (9 starters aren't playing, 2 bench players are.)",
+   "prio": 4
+  },
   {
    "at": "2026-12-31T17:51-06:00",
    "title": "Alex Sarr: day-to-day",
@@ -599,15 +606,9 @@
    "title": "\ud83d\udcc8 Pickup: +36 this week",
    "body": "Add Ryan Rollins (MIL, 2 games from Fri), drop Mikal Bridges. About +36 points this week, about 12 less after that.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-17T01:08-06:00",
-   "title": "Lineup check",
-   "body": "Donovan Mitchell doesn't play today but is in your lineup. Ja Morant is on your bench and plays today. (10 starters aren't playing, 1 bench players are.)",
-   "prio": 4
   }
  ],
- "at": "2026-12-31T17:51-06:00",
+ "at": "2027-01-01T00:36-06:00",
  "on": false,
- "lineup_day": "2026-12-23"
+ "lineup_day": "2027-01-01"
 }
