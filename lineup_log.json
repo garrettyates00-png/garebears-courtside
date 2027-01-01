@@ -1,6 +1,15 @@
 [
  {
   "date": "2027-01-01",
+  "status": "ok",
+  "moved": [],
+  "note": "Lineup was already optimal.",
+  "at": "Jan 1, 10:53 AM CT",
+  "src": "schedule",
+  "pass": "late"
+ },
+ {
+  "date": "2027-01-01",
   "status": "saved",
   "moved": [
    "Ausar Thompson: BE to UTIL, plays today (36.9 proj)",
@@ -358,16 +367,5 @@
   "at": "Dec 22, 12:59 AM CT",
   "src": "schedule",
   "pass": "early"
- },
- {
-  "date": "2026-12-21",
-  "status": "saved",
-  "moved": [
-   "Ausar Thompson: SF to BE, slot needed for a player with a game",
-   "Andrew Wiggins: BE to SF, plays today (20.4 proj)"
-  ],
-  "at": "Dec 21, 11:12 AM CT",
-  "src": "schedule",
-  "pass": "late"
  }
 ]
