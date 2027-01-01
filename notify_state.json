@@ -4,13 +4,13 @@
   "3908809": "",
   "4066261": "",
   "3917376": "",
-  "4066328": "",
+  "4066328": "DAY_TO_DAY",
   "3064514": "",
   "4279888": "",
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
-  "5160992": "DAY_TO_DAY",
+  "5160992": "",
   "4066354": "",
   "4017837": "",
   "3147657": "",
@@ -57,6 +57,7 @@
   4278129,
   4351852,
   4395723,
+  4397014,
   4397136,
   4431785,
   4432241,
@@ -75,7 +76,6 @@
   4845374,
   5061589,
   5101761,
-  5105550,
   5107173,
   5149077,
   5254165
@@ -247,6 +247,24 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2027-01-01T15:48-06:00",
+   "title": "Jarrett Allen: day-to-day",
+   "body": "Jarrett Allen is day-to-day.\nAllen logged 17 points (7-12 FG, 3-4 FT), seven rebounds and one block over 30 minutes during Thursday's 135-123 victory over the Clippers.",
+   "prio": 3
+  },
+  {
+   "at": "2027-01-01T15:48-06:00",
+   "title": "Alex Sarr: back to full health",
+   "body": "Alex Sarr is back to full health.\nSarr (right thumb sprain) is available for Friday's game against the Spurs.",
+   "prio": 3
+  },
+  {
+   "at": "2027-01-01T15:48-06:00",
+   "title": "\ud83c\udd93 Just dropped: Quentin Grimes",
+   "body": "Quentin Grimes (LAL, 28.1 avg) is now available, on waivers until Sun 2 AM. Your weakest healthy player is Jalen Green (27.6).",
+   "prio": 3
+  },
   {
    "at": "2027-01-01T00:36-06:00",
    "title": "Lineup check",
@@ -588,27 +606,9 @@
    "title": "\ud83d\udea8 Andrew Wiggins: OUT",
    "body": "Andrew Wiggins is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Zach Edey (MEM, 33 avg) does.\nWiggins (personal) is out for Friday's game against the Clippers.",
    "prio": 5
-  },
-  {
-   "at": "2026-12-18T14:28-06:00",
-   "title": "\ud83d\udcc8 Pickup: +38 this week",
-   "body": "Add Zach Edey (MEM, 2 games from today), drop Mikal Bridges. About +38 points this week.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-17T20:08-06:00",
-   "title": "Jaylen Brown: back to full health",
-   "body": "Jaylen Brown is back to full health.\nBrown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "prio": 3
-  },
-  {
-   "at": "2026-12-17T17:01-06:00",
-   "title": "\ud83d\udcc8 Pickup: +36 this week",
-   "body": "Add Ryan Rollins (MIL, 2 games from Fri), drop Mikal Bridges. About +36 points this week, about 12 less after that.",
-   "prio": 4
   }
  ],
- "at": "2027-01-01T09:22-06:00",
+ "at": "2027-01-01T15:48-06:00",
  "on": false,
  "lineup_day": "2027-01-01"
 }
