@@ -6,7 +6,7 @@
   "3917376": "",
   "4066328": "DAY_TO_DAY",
   "3064514": "",
-  "4279888": "",
+  "4279888": "DAY_TO_DAY",
   "2595516": "",
   "4684742": "",
   "5041955": "OUT",
@@ -36,7 +36,8 @@
   "11|4351852|4437244": "2026-12-28",
   "11|6478|3908845": "2026-12-28",
   "11|6478|4437244": "2026-12-28",
-  "11|4711272|3908845": "2026-12-28"
+  "11|4711272|3908845": "2026-12-28",
+  "11|4594327|4437244": "2027-01-01"
  },
  "fa_ids": [
   3978,
@@ -247,6 +248,18 @@
  ],
  "seeded": true,
  "log": [
+  {
+   "at": "2027-01-01T20:38-06:00",
+   "title": "Ja Morant: day-to-day",
+   "body": "Ja Morant is day-to-day.\nMorant (illness) is listed as questionable for Saturday's game versus Boston.",
+   "prio": 3
+  },
+  {
+   "at": "2027-01-01T20:38-06:00",
+   "title": "\ud83d\udcc8 Pickup: +34 this week",
+   "body": "Add Keegan Murray (SAC, 2 games from Sat), drop Jalen Green. About +34 points this week.",
+   "prio": 4
+  },
   {
    "at": "2027-01-01T15:48-06:00",
    "title": "Jarrett Allen: day-to-day",
@@ -594,21 +607,9 @@
    "title": "Lineup check",
    "body": "Andrew Wiggins is out but is in your lineup. Payton Pritchard is on your bench and plays today.",
    "prio": 4
-  },
-  {
-   "at": "2026-12-18T14:28-06:00",
-   "title": "\ud83d\udea8 Alex Sarr: day-to-day",
-   "body": "Alex Sarr is day-to-day. He's in your lineup today.\nSarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
-   "prio": 4
-  },
-  {
-   "at": "2026-12-18T14:28-06:00",
-   "title": "\ud83d\udea8 Andrew Wiggins: OUT",
-   "body": "Andrew Wiggins is OUT. He's in your lineup today. Nobody on your bench plays today. Free agent Zach Edey (MEM, 33 avg) does.\nWiggins (personal) is out for Friday's game against the Clippers.",
-   "prio": 5
   }
  ],
- "at": "2027-01-01T15:48-06:00",
+ "at": "2027-01-01T20:38-06:00",
  "on": false,
  "lineup_day": "2027-01-01"
 }
