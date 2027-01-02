@@ -43,7 +43,6 @@
   3978,
   6478,
   6589,
-  2490149,
   2528210,
   2530530,
   2583632,
@@ -60,6 +59,7 @@
   4395723,
   4397014,
   4397136,
+  4431679,
   4431785,
   4432241,
   4432582,
@@ -244,7 +244,8 @@
   "r|2026-12-30|7|ADD:Dominick Barlow|DROP:Saddiq Bey",
   "r|2026-12-31|10|ADD:Aaron Nesmith|DROP:Brandon Williams",
   "r|2026-12-31|7|ADD:Dominick Barlow|DROP:Donte DiVincenzo",
-  "r|2026-12-31|7|ADD:Donte DiVincenzo|DROP:Dominick Barlow"
+  "r|2026-12-31|7|ADD:Donte DiVincenzo|DROP:Dominick Barlow",
+  "r|2027-01-01|5|ADD:CJ McCollum|DROP:Precious Achiuwa"
  ],
  "seeded": true,
  "log": [
@@ -609,7 +610,7 @@
    "prio": 4
   }
  ],
- "at": "2027-01-01T20:38-06:00",
+ "at": "2027-01-02T04:10-06:00",
  "on": false,
  "lineup_day": "2027-01-01"
 }
